@@ -33,6 +33,63 @@
   .pz-metodo-item p{margin:0;color:#555;line-height:1.75}
   @media(max-width:900px){.pz-fases{grid-template-columns:1fr}}
   @media(max-width:700px){.pz-incluye-grid{grid-template-columns:1fr}.pz-metodo-grid{grid-template-columns:1fr}}
+
+  /* POZUELO V4 */
+  .pz-fase{box-shadow:0 10px 28px rgba(0,0,0,.08);transition:transform .3s ease,box-shadow .3s ease}
+  .pz-fase:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+  .pz-fase-num{font-size:3.5rem;font-weight:900}
+  .pz-fase-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .pz-fase-ico{flex:0 0 56px;width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:24px}
+  .pz-incluye-item{background:#262b33;border:1px solid rgba(212,175,55,.25);border-left:3px solid var(--gold);border-radius:12px;padding:28px;transition:transform .3s ease,box-shadow .3s ease}
+  .pz-incluye-item:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+  .pz-incluye-ico{color:var(--gold);font-size:28px;margin-bottom:12px}
+  .pz-metodo-item{background:#fff;box-shadow:0 10px 28px rgba(0,0,0,.08);transition:transform .3s ease,box-shadow .3s ease}
+  .pz-metodo-item:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+  .pz-metodo-num{font-size:3.5rem;font-weight:900}
+  .pz-metodo-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .pz-metodo-ico{flex:0 0 56px;width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:24px}
+
+  /* V4 — mejoras visuales: contraste, CTAs, jerarquía (sin tocar el copy) */
+  .hero-simple::before{background:linear-gradient(100deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.28) 100%)}
+  .blog-post-body h2{font-size:2.25rem;font-weight:800;color:#111827}
+  .blog-post-body h2::after{content:'';display:block;width:60px;height:4px;background:var(--gold);margin-top:12px}
+  .section-title::after{height:4px}
+  .blog-post-main-img{border:1px solid rgba(212,175,55,.55);box-shadow:0 14px 34px rgba(0,0,0,.20)}
+  .v4-band-grey{background:#F4F5F7}
+  .v4-grey-sec{background-color:#F4F5F7}
+  .v4-band-dark{background:#1E2229}
+  .v4-band-dark .blog-post-body{color:rgba(255,255,255,.88)}
+  .v4-band-dark .blog-post-body h2{color:#fff}
+  .v4-band-dark .blog-post-body p{color:rgba(255,255,255,.88)}
+  .v4-dark2{background-color:#1E2229!important}
+  .v4-lead{background:#fff;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:22px 24px;box-shadow:0 6px 22px rgba(0,0,0,.07);font-size:1.08rem}
+  .v4-cols{column-count:2;column-gap:44px}
+  .v4-cols p{break-inside:avoid}
+  .v4-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .v4-fig{position:relative;margin-bottom:0!important}
+  .v4-fig img{border:1px solid rgba(212,175,55,.55)!important;box-shadow:0 14px 34px rgba(0,0,0,.20);border-radius:8px 8px 0 0!important}
+  .v4-photo-tag{position:absolute;top:14px;left:14px;background:rgba(10,10,10,.88);color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.5px;padding:8px 14px;border-radius:20px;display:inline-flex;align-items:center;gap:8px}
+  .v4-caption{background:#1E2229;color:var(--gold)!important;font-size:.95rem!important;padding:14px 20px!important;border-radius:0 0 8px 8px;margin:0 0 6px!important;text-align:center;line-height:1.6}
+  .v4-btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:16px 30px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(212,175,55,.45);font-size:1rem;text-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .25s ease,box-shadow .25s ease}
+  .v4-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(212,175,55,.55);color:#fff}
+  .v4-phone{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--gold-dark);text-decoration:none}
+  .v4-cta-dark .v4-phone{color:var(--gold)}
+  .v4-cta-banner{background:#F4F5F7;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:56px 8%;text-align:center}
+  .v4-cta-banner h3{font-size:1.7rem;font-weight:800;margin:0 0 6px}
+  .v4-cta-dark{background:#1E2229;color:#fff;padding:64px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-dark h3{font-size:1.75rem;font-weight:800;margin:0 0 24px;color:#fff}
+  .v4-cta-note{margin:18px 0 0;color:rgba(255,255,255,.75);font-size:.98rem}
+  .v4-cta-note i{color:var(--gold);margin-right:8px}
+  .v4-cta-line{padding:46px 8%;text-align:center;background:#fff;border-top:1px solid rgba(0,0,0,.08)}
+  .v4-cta-line p{font-size:1.25rem;font-weight:700;margin:0 0 20px}
+  .v4-cta-preform{background:#F4F5F7;padding:42px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-preform p{font-size:1.2rem;font-weight:700;margin:0 0 10px}
+  .v4-cta-preform .v4-phone{color:var(--gold-dark)}
+  .v4-cta-row{display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:22px}
+  .v4-faq details summary::after{content:'\f078';font-family:'Font Awesome 6 Free';font-weight:900;float:right;color:var(--gold);margin-left:12px}
+  @media(max-width:900px){.v4-cols{column-count:1}}
+  @media(max-width:560px){.v4-cta-banner h3,.v4-cta-dark h3{font-size:1.35rem}.v4-btn{padding:14px 22px;font-size:.92rem}.v4-photo-tag{font-size:.78rem;top:10px;left:10px}}
+
   </style>
 </head>
 <body>
@@ -64,59 +121,81 @@
       </div>
     </div>
   </section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-band-grey"><div class="blog-post-container"><article class="blog-post-body">
     <div class="blog-post-main-img"><img src="img/landing/integral-hall.jpg" alt="Reforma integral en Pozuelo de Alarcón: recibidor luminoso de un chalet reformado por Tadelart"></div>
-    <p>En Tadelart Reformas hacemos Reformas Integrales para renovar por completo cada estancia de tu vivienda en Pozuelo de Alarcón, desde la cocina y los baños hasta el salón, los dormitorios, las instalaciones y los acabados. Tanto si es transformar un chalet unifamiliar en Somosaguas, Monteclaro o La Finca como actualizar un piso grande en Prado de Somosaguas, adaptamos cada proyecto a tu hogar. Actualizamos las instalaciones antiguas, optimizamos la distribución e integramos soluciones de eficiencia energética para lograr una casa cómoda y funcional.</p>
-<p>Planificar las Reformas Integrales en chalets o viviendas grandes con jardín y varios baños exige una gestión rigurosa de todos los oficios. En Tadelart Reformas disponemos de un equipo propio y te ofrecemos un único interlocutor que coordina cada fase del proceso de principio a fin. Así llevamos un control total de la obra, respetando los compromisos acordados y entregando un presupuesto cerrado antes de empezar los trabajos.</p>
+    <p class="v4-lead">En Tadelart Reformas hacemos Reformas Integrales para renovar por completo cada estancia de tu vivienda en Pozuelo de Alarcón, desde la cocina y los baños hasta el salón, los dormitorios, las instalaciones y los acabados. Tanto si es transformar un chalet unifamiliar en Somosaguas, Monteclaro o La Finca como actualizar un piso grande en Prado de Somosaguas, adaptamos cada proyecto a tu hogar. Actualizamos las instalaciones antiguas, optimizamos la distribución e integramos soluciones de eficiencia energética para lograr una casa cómoda y funcional.</p>
+<div class="v4-cols"><p>Planificar las Reformas Integrales en chalets o viviendas grandes con jardín y varios baños exige una gestión rigurosa de todos los oficios. En Tadelart Reformas disponemos de un equipo propio y te ofrecemos un único interlocutor que coordina cada fase del proceso de principio a fin. Así llevamos un control total de la obra, respetando los compromisos acordados y entregando un presupuesto cerrado antes de empezar los trabajos.</p>
 <p>Trabajamos en todo Pozuelo de Alarcón: Pozuelo Pueblo y centro, La Estación y Avenida de Europa, Somosaguas y Prado de Somosaguas, La Finca, Monteclaro, Monte Alina, Húmera y zonas colindantes. Conocemos las viviendas típicas de la zona, desde pisos y adosados del centro y La Estación hasta chalets de las urbanizaciones de Somosaguas, La Finca y Monteclaro.</p>
 <p>Hacer una reforma en una vivienda en Pozuelo de Alarcón exige entender las características de cada zona, ya sea en las amplias urbanizaciones con chalets o en los núcleos más tradicionales. En enclaves como Somosaguas, Monteclaro, La Finca, Prado Largo o Monte Alina predominan los grandes chalets con jardín, donde es muy habitual abrir la cocina hacia el salón y hacia el exterior, actualizar varios baños o redistribuir las plantas para conseguir espacios más diáfanos y ganar mucha más luz natural. En zonas como Prado de Somosaguas, La Finca, Avenida de Europa, Pozuelo Pueblo, La Estación o Húmera, la tipología cambia hacia pisos amplios, dúplex y áticos que a menudo necesitan una actualización completa de su distribución, la creación de vestidores a medida y una mejor entrada de luz.</p>
-<p>En Tadelart sabemos que cada hogar en Pozuelo de Alarcón es diferente y exige una respuesta a medida. Lo que nos hace distintos es que trabajamos con un solo equipo coordinado y ponemos a tu disposición un único interlocutor durante todo el proceso. Desde la primera visita gratuita hasta la entrega, nos encargamos de todo de principio a fin, con un presupuesto cerrado y sin sorpresas. Transformamos tu casa adaptándola por completo a tu forma de vivir, cuidando cada detalle y cumpliendo los plazos acordados para que disfrutes del resultado desde el primer día.</p>
-  </article></div>
+<p>En Tadelart sabemos que cada hogar en Pozuelo de Alarcón es diferente y exige una respuesta a medida. Lo que nos hace distintos es que trabajamos con un solo equipo coordinado y ponemos a tu disposición un único interlocutor durante todo el proceso. Desde la primera visita gratuita hasta la entrega, nos encargamos de todo de principio a fin, con un presupuesto cerrado y sin sorpresas. Transformamos tu casa adaptándola por completo a tu forma de vivir, cuidando cada detalle y cumpliendo los plazos acordados para que disfrutes del resultado desde el primer día.</p></div>
+  </article></div></div>
   <section class="section-light"><div class="container">
     <span class="section-tag">Vivir durante la obra</span><h2 class="section-title">Reformar un chalet en Pozuelo de Alarcón sin salir de casa</h2>
     <div class="pz-fases">
-      <div class="pz-fase"><div class="pz-fase-num">01</div><h3>Planificar por zonas</h3><p>Reformar un chalet en Pozuelo de Alarcón sin salir de casa es una opción perfectamente viable y muy demandada por nuestros clientes. Para conseguirlo, la clave está en una planificación minuciosa por fases, dividiendo el chalet en zonas de trabajo y zonas habitables. Antes de empezar, estudiamos la distribución de la vivienda para habilitar una planta o un sector completo donde la familia pueda vivir con total normalidad, incluyendo dormitorios, un baño operativo y una zona provisional de cocina si es necesario.</p></div>
-      <div class="pz-fase"><div class="pz-fase-num">02</div><h3>Proteger y aislar la obra</h3><p>Durante la ejecución, sellamos y protegemos las zonas en obra para aislar el polvo, la suciedad y el ruido tanto como sea posible. Los accesos a la zona de obras se independizan y se establecen horarios estrictos de trabajo para respetar el descanso. El equipo de Tadelart coordina cada gremio para avanzar de manera limpia y ordenada, garantizando que los servicios básicos de la parte habitable de la casa sigan funcionando sin interrupciones durante todo el proceso.</p></div>
-      <div class="pz-fase"><div class="pz-fase-num">03</div><h3>Los momentos de salir</h3><p>Aunque en la mayoría de los casos es posible permanecer en la vivienda, hay momentos puntuales en los que sí conviene salir de casa durante unos días. Esto suele recomendarse cuando se van a realizar trabajos muy invasivos en las zonas comunes principales, como la reforma completa de la cocina o de todos los baños a la vez, o durante el acuchillado y barnizado de suelos. Planificamos estos momentos críticos con antelación para que puedas organizarte con total tranquilidad fuera de casa solo el tiempo estrictamente necesario.</p></div>
+      <div class="pz-fase"><div class="pz-fase-top"><div class="pz-fase-num">01</div><i class="fa-solid fa-map pz-fase-ico"></i></div><h3>Planificar por zonas</h3><p>Reformar un chalet en Pozuelo de Alarcón sin salir de casa es una opción perfectamente viable y muy demandada por nuestros clientes. Para conseguirlo, la clave está en una planificación minuciosa por fases, dividiendo el chalet en zonas de trabajo y zonas habitables. Antes de empezar, estudiamos la distribución de la vivienda para habilitar una planta o un sector completo donde la familia pueda vivir con total normalidad, incluyendo dormitorios, un baño operativo y una zona provisional de cocina si es necesario.</p></div>
+      <div class="pz-fase"><div class="pz-fase-top"><div class="pz-fase-num">02</div><i class="fa-solid fa-shield-halved pz-fase-ico"></i></div><h3>Proteger y aislar la obra</h3><p>Durante la ejecución, sellamos y protegemos las zonas en obra para aislar el polvo, la suciedad y el ruido tanto como sea posible. Los accesos a la zona de obras se independizan y se establecen horarios estrictos de trabajo para respetar el descanso. El equipo de Tadelart coordina cada gremio para avanzar de manera limpia y ordenada, garantizando que los servicios básicos de la parte habitable de la casa sigan funcionando sin interrupciones durante todo el proceso.</p></div>
+      <div class="pz-fase"><div class="pz-fase-top"><div class="pz-fase-num">03</div><i class="fa-solid fa-door-open pz-fase-ico"></i></div><h3>Los momentos de salir</h3><p>Aunque en la mayoría de los casos es posible permanecer en la vivienda, hay momentos puntuales en los que sí conviene salir de casa durante unos días. Esto suele recomendarse cuando se van a realizar trabajos muy invasivos en las zonas comunes principales, como la reforma completa de la cocina o de todos los baños a la vez, o durante el acuchillado y barnizado de suelos. Planificamos estos momentos críticos con antelación para que puedas organizarte con total tranquilidad fuera de casa solo el tiempo estrictamente necesario.</p></div>
     </div>
   </div></section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-cta-banner">
+    <h3>¿Tienes un proyecto en mente en Pozuelo de Alarcón?</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <div class="v4-band-dark"><div class="blog-post-container"><article class="blog-post-body">
     <h2>Reformar en Pozuelo de Alarcón: lo que hay que saber</h2>
-    <p>Las Reformas Integrales en chalets independientes y adosados suelen centrarse en sustituir las instalaciones, actualizar varios baños y redistribuir las plantas. Una reforma muy pedida es conectar la cocina con el salón y la zona del jardín, creando espacios amplios, continuos y llenos de luz natural.</p>
+    <div class="v4-cols"><p>Las Reformas Integrales en chalets independientes y adosados suelen centrarse en sustituir las instalaciones, actualizar varios baños y redistribuir las plantas. Una reforma muy pedida es conectar la cocina con el salón y la zona del jardín, creando espacios amplios, continuos y llenos de luz natural.</p>
     <p>En las viviendas de urbanizaciones cerradas, como los pisos grandes, dúplex y áticos de Prado de Somosaguas o La Finca, el trabajo se orienta a redistribuir los interiores para ganar amplitud. Los vestidores y armarios a medida ayudan a aprovechar al máximo el almacenamiento manteniendo una estética cuidada.</p>
     <p>Antes de empezar, hay que gestionar la licencia o declaración responsable ante el Ayuntamiento de Pozuelo de Alarcón y decidir si la obra se hace de forma global o por fases. En Tadelart Reformas hacemos una visita gratuita a la vivienda para evaluar sus características y ofrecerte un presupuesto cerrado sin sorpresas.</p>
     <p>Reformar una vivienda en Pozuelo de Alarcón implica tener en cuenta aspectos clave que marcan la diferencia entre un chalet y un piso. Mientras que los chalets permiten intervenciones muy versátiles en varias plantas y conexión directa con el jardín, los pisos y áticos suelen requerir soluciones para optimizar el espacio y mejorar la entrada de luz. En cuanto a la gestión administrativa, cualquier intervención importante exige tramitar la licencia o la declaración responsable en el Ayuntamiento de Pozuelo de Alarcón, dependiendo del alcance de la obra. En Tadelart nos encargamos de preparar y presentar toda la documentación técnica necesaria para que no tengas que preocuparte por la burocracia.</p>
-    <p>A la hora de planificar los trabajos, puedes optar por una obra global que renueve toda la vivienda de una vez o dividir el proyecto por fases. Esta segunda opción es muy habitual en chalets y viviendas grandes de Pozuelo de Alarcón, ya que permite acometer la reforma por zonas. Además, en muchos chalets y viviendas unifamiliares es perfectamente viable reformar sin necesidad de salir de casa, organizando los trabajos por sectores para que puedas seguir haciendo tu vida cotidiana con las mínimas molestias mientras transformamos tu hogar.</p>
-  </article></div>
+    <p>A la hora de planificar los trabajos, puedes optar por una obra global que renueve toda la vivienda de una vez o dividir el proyecto por fases. Esta segunda opción es muy habitual en chalets y viviendas grandes de Pozuelo de Alarcón, ya que permite acometer la reforma por zonas. Además, en muchos chalets y viviendas unifamiliares es perfectamente viable reformar sin necesidad de salir de casa, organizando los trabajos por sectores para que puedas seguir haciendo tu vida cotidiana con las mínimas molestias mientras transformamos tu hogar.</p></div>
+  </article></div></div>
 <div class="blog-post-container"><article class="blog-post-body">
     <h2>Proyectos reales en Pozuelo de Alarcón</h2>
-    <div class="blog-single-image" style="margin:20px 0;text-align:center;"><img src="img/landing/integral-salon.jpg" alt="Salón reformado abierto a la cocina en Pozuelo de Alarcón" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">Salón abierto a la cocina y al jardín, con mucha luz natural: la reforma que más piden los chalets de Somosaguas, Monteclaro, La Finca y Prado Largo.</p>
-    <div class="blog-single-image" style="margin:30px 0;text-align:center;"><img src="img/landing/integral-dormitorio.jpg" alt="Dormitorio reformado con vestidor a medida en Pozuelo de Alarcón" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">Dormitorio principal con vestidor a medida y armarios empotrados: el almacenaje que encaja en los pisos grandes, dúplex y áticos de Prado de Somosaguas y La Finca.</p>
+    <div class="blog-single-image v4-fig" style="margin:20px 0;text-align:center;"><img src="img/landing/salon-real-madera.jpg" alt="Salón moderno reformado con pared de madera y chimenea en Pozuelo de Alarcón" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-couch"></i>Salón · Pozuelo de Alarcón</span></div>
+    <p class="v4-caption">Salón moderno con pared de madera, chimenea y luz cálida: la reforma que más piden los chalets de Somosaguas, Monteclaro, La Finca y Prado Largo en Pozuelo.</p>
+    <div class="blog-single-image v4-fig" style="margin:30px 0;text-align:center;"><img src="img/landing/integral-dormitorio.jpg" alt="Dormitorio reformado con vestidor a medida en Pozuelo de Alarcón" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-bed"></i>Dormitorio · Pozuelo de Alarcón</span></div>
+    <p class="v4-caption">Dormitorio principal con vestidor a medida y armarios empotrados: el almacenaje que encaja en los pisos grandes, dúplex y áticos de Prado de Somosaguas y La Finca.</p>
   </article></div>
-  <section class="section-dark"><div class="container">
+  <div class="v4-cta-line">
+    <p>¿Quieres un resultado así en tu casa?</p>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Todo incluido</span><h2 class="section-title">¿Qué incluye nuestra reforma integral?</h2>
     <div class="pz-incluye-grid">
-      <div class="pz-incluye-item"><h3>Proyecto completo</h3><p>Diseñamos Reformas Integrales en Pozuelo de Alarcón: chalets con la cocina abierta al salón y al jardín, redistribución de plantas para ganar luz, y pisos grandes, dúplex y áticos con vestidores a medida.</p></div>
-      <div class="pz-incluye-item"><h3>Coordinación de gremios</h3><p>Olvídate de llamar a distintos profesionales: un único interlocutor coordina albañilería, fontanería, electricidad, carpintería, pintura y climatización, ideal para chalets grandes con varios baños y muchas estancias.</p></div>
-      <div class="pz-incluye-item"><h3>Instalaciones nuevas</h3><p>Actualizamos por completo la fontanería, la electricidad y la climatización de tu vivienda en Pozuelo de Alarcón. Renovamos instalaciones antiguas para ganar seguridad, confort y eficiencia energética en todas las estancias de tu chalet o piso.</p></div>
-      <div class="pz-incluye-item"><h3>Entrada a vivir</h3><p>Al terminar las Reformas Integrales, hacemos una limpieza a fondo de toda la vivienda en Pozuelo de Alarcón. Te entregamos tu casa ordenada, rematada y lista para entrar a vivir desde el primer día.</p></div>
+      <div class="pz-incluye-item"><i class="fa-solid fa-house-chimney pz-incluye-ico"></i><h3>Proyecto completo</h3><p>Diseñamos Reformas Integrales en Pozuelo de Alarcón: chalets con la cocina abierta al salón y al jardín, redistribución de plantas para ganar luz, y pisos grandes, dúplex y áticos con vestidores a medida.</p></div>
+      <div class="pz-incluye-item"><i class="fa-solid fa-people-group pz-incluye-ico"></i><h3>Coordinación de gremios</h3><p>Olvídate de llamar a distintos profesionales: un único interlocutor coordina albañilería, fontanería, electricidad, carpintería, pintura y climatización, ideal para chalets grandes con varios baños y muchas estancias.</p></div>
+      <div class="pz-incluye-item"><i class="fa-solid fa-bolt pz-incluye-ico"></i><h3>Instalaciones nuevas</h3><p>Actualizamos por completo la fontanería, la electricidad y la climatización de tu vivienda en Pozuelo de Alarcón. Renovamos instalaciones antiguas para ganar seguridad, confort y eficiencia energética en todas las estancias de tu chalet o piso.</p></div>
+      <div class="pz-incluye-item"><i class="fa-solid fa-key pz-incluye-ico"></i><h3>Entrada a vivir</h3><p>Al terminar las Reformas Integrales, hacemos una limpieza a fondo de toda la vivienda en Pozuelo de Alarcón. Te entregamos tu casa ordenada, rematada y lista para entrar a vivir desde el primer día.</p></div>
     </div>
   </div></section>
-  <section class="section-light"><div class="container">
+  <section class="section-light v4-grey-sec"><div class="container">
     <span class="section-tag">Nuestro Método</span><h2 class="section-title">Cómo hacemos una reforma integral</h2>
     <p class="section-desc">Un proceso claro en 4 pasos para que vivas tu reforma con total tranquilidad desde la primera visita hasta la entrega.</p>
     <div class="pz-metodo-grid">
-      <div class="pz-metodo-item"><div class="pz-metodo-num">01</div><h3>Visita y toma de datos</h3><p>Hacemos una visita gratuita a tu chalet o piso en Pozuelo de Alarcón. Tomamos medidas, revisamos el estado real de las instalaciones y escuchamos cómo vive tu familia y qué cambios necesita para ganar luz y comodidad.</p></div>
-      <div class="pz-metodo-item"><div class="pz-metodo-num">02</div><h3>Proyecto y presupuesto</h3><p>Te presentamos un proyecto detallado con plano de distribución, calidades claras y presupuesto CERRADO sin partidas abiertas. Definimos juntos si prefieres una obra global o por fases y qué permiso o declaración responsable hace falta.</p></div>
-      <div class="pz-metodo-item"><div class="pz-metodo-num">03</div><h3>Ejecución por fases</h3><p>Demolición, instalaciones, tabiquería, solados, acabados y pintura, secuenciados por plantas o zonas según la planificación. En muchos chalets de Somosaguas, Monteclaro, La Finca y Prado Largo se puede hacer la obra sin salir de la vivienda.</p></div>
-      <div class="pz-metodo-item"><div class="pz-metodo-num">04</div><h3>Entrega y garantía</h3><p>Entrega final limpia y revisión detallada de todos los acabados contigo, estancia por estancia, para dejar cada remate como se acordó desde el primer día en Pozuelo de Alarcón.</p></div>
+      <div class="pz-metodo-item"><div class="pz-metodo-top"><div class="pz-metodo-num">01</div><i class="fa-solid fa-ruler pz-metodo-ico"></i></div><h3>Visita y toma de datos</h3><p>Hacemos una visita gratuita a tu chalet o piso en Pozuelo de Alarcón. Tomamos medidas, revisamos el estado real de las instalaciones y escuchamos cómo vive tu familia y qué cambios necesita para ganar luz y comodidad.</p></div>
+      <div class="pz-metodo-item"><div class="pz-metodo-top"><div class="pz-metodo-num">02</div><i class="fa-solid fa-file-invoice pz-metodo-ico"></i></div><h3>Proyecto y presupuesto</h3><p>Te presentamos un proyecto detallado con plano de distribución, calidades claras y presupuesto CERRADO sin partidas abiertas. Definimos juntos si prefieres una obra global o por fases y qué permiso o declaración responsable hace falta.</p></div>
+      <div class="pz-metodo-item"><div class="pz-metodo-top"><div class="pz-metodo-num">03</div><i class="fa-solid fa-list-check pz-metodo-ico"></i></div><h3>Ejecución por fases</h3><p>Demolición, instalaciones, tabiquería, solados, acabados y pintura, secuenciados por plantas o zonas según la planificación. En muchos chalets de Somosaguas, Monteclaro, La Finca y Prado Largo se puede hacer la obra sin salir de la vivienda.</p></div>
+      <div class="pz-metodo-item"><div class="pz-metodo-top"><div class="pz-metodo-num">04</div><i class="fa-solid fa-key pz-metodo-ico"></i></div><h3>Entrega y garantía</h3><p>Entrega final limpia y revisión detallada de todos los acabados contigo, estancia por estancia, para dejar cada remate como se acordó desde el primer día en Pozuelo de Alarcón.</p></div>
     </div>
   </div></section>
-  <section class="section-dark"><div class="container">
+  <div class="v4-cta-dark">
+    <h3>Sin sorpresas en el precio final ni retrasos en la entrega</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-calendar-check"></i>Pide tu visita gratuita</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+    <p class="v4-cta-note"><i class="fa-solid fa-clock"></i>Respuesta en menos de 24 horas</p>
+  </div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas integrales</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div class="v4-faq" style="max-width:900px;margin:30px auto 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Se pueden hacer Reformas Integrales en un chalet sin salir de la vivienda?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">Depende del alcance, del número de plantas y de si se renuevan las instalaciones de agua y electricidad a la vez. En chalets de varias plantas a veces se puede acotar la zona de trabajo, aunque para mayor comodidad suele recomendarse no vivir dentro mientras se hacen los trabajos principales. Analizamos las alternativas en la visita gratuita antes de definir el plan de obra.</p>
@@ -155,6 +234,10 @@
         </details>
 </div>
   </div></section>
+  <div class="v4-cta-preform">
+    <p>¿Tienes alguna otra duda sobre tu reforma?</p>
+    <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>Llámanos al 609 102 087</a>
+  </div>
 <!-- SECTION: CONTACTO (idéntico al index.html para que JS lo trate igual) -->
   <section class="contact-section" id="contacto">
     <div class="contact-grid">
