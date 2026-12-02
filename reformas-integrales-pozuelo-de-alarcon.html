@@ -39,7 +39,9 @@
 
   /* Secciones más juntas: menos aire entre secciones, página más seguida y continua */
   .section-dark,.section-light{padding:44px 8%}
-  .blog-post-container{padding:44px 20px}
+  /* v8: todo el contenido arranca en el mismo borde izquierdo (sin envoltorios centrados) */
+  @media(min-width:769px){.blog-post-container{max-width:900px;margin:0 0 0 8%;padding:44px 0}}
+  @media(max-width:768px){section.section-dark .container,section.section-light .container{padding-left:0 !important;padding-right:0 !important}}
   </style>
 </head>
 <body>
@@ -124,7 +126,7 @@
   </div></section>
   <section class="section-dark"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas integrales</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div style="max-width:none;margin:30px 0 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Se pueden hacer Reformas Integrales en un chalet sin salir de la vivienda?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">Depende del alcance, del número de plantas y de si se renuevan las instalaciones de agua y electricidad a la vez. En chalets de varias plantas a veces se puede acotar la zona de trabajo, aunque para mayor comodidad suele recomendarse no vivir dentro mientras se hacen los trabajos principales. Analizamos las alternativas en la visita gratuita antes de definir el plan de obra.</p>
