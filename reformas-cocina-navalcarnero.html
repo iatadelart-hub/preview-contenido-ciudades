@@ -41,7 +41,9 @@
 
   /* Secciones más juntas: menos aire entre secciones, página más seguida y continua */
   .section-dark,.section-light{padding:44px 8%}
-  .blog-post-container{padding:44px 20px}
+  /* v8: todo el contenido arranca en el mismo borde izquierdo (sin envoltorios centrados) */
+  @media(min-width:769px){.blog-post-container{max-width:900px;margin:0 0 0 8%;padding:44px 0}}
+  @media(max-width:768px){section.section-dark .container,section.section-light .container{padding-left:0 !important;padding-right:0 !important}}
   </style>
 </head>
 <body>
@@ -99,7 +101,7 @@
   </article></div></div>
   <section class="section-light"><div class="container">
     <span class="section-tag">Todo incluido</span><h2 class="section-title">¿Qué incluye nuestra reforma de cocina?</h2>
-    <div style="max-width:900px;margin:36px auto 0;">
+    <div style="max-width:none;margin:36px 0 0;">
       <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Diseño personalizado</h3><p>Estudiamos tu cocina en tu propia casa y te proponemos la distribución que encaja: en L o en U para los pisos pequeños del casco, con isla o península para los chalets de El Pinar y La Dehesa. Ves la propuesta con planos y materiales antes de que empiece la obra.</p></div></div>
       <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Mobiliario y encimeras</h3><p>Muebles a medida hasta el techo para ganar almacenaje en cocinas pequeñas, y encimeras resistentes de cuarzo, Silestone, Dekton, granito o porcelánico de gran formato, elegidas para el uso que le das a tu cocina cada día.</p></div></div>
       <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Instalaciones nuevas</h3><p>Revisamos y renovamos fontanería, electricidad, gas y evacuación cuando tu cocina lo necesita, algo habitual en las casas de pueblo de más de 50 años. Movemos las tomas al abrir la cocina al salón, con materiales homologados y certificaciones.</p></div></div>
@@ -126,7 +128,7 @@
   </div></section>
   <section class="section-dark"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas de cocina</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div style="max-width:none;margin:30px 0 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Cuánto cuesta reformar una cocina?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">El presupuesto depende del tamaño de la cocina, los materiales elegidos y si hay que mover instalaciones. Tras la visita gratuita te entregamos un presupuesto detallado y CERRADO antes de empezar, sin sorpresas.</p>
