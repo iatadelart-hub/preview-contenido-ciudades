@@ -39,7 +39,9 @@
 
   /* Secciones más juntas: menos aire entre secciones, página más seguida y continua */
   .section-dark,.section-light{padding:44px 8%}
-  .blog-post-container{padding:44px 20px}
+  /* v8: todo el contenido arranca en el mismo borde izquierdo (sin envoltorios centrados) */
+  @media(min-width:769px){.blog-post-container{max-width:900px;margin:0 0 0 8%;padding:44px 0}}
+  @media(max-width:768px){section.section-dark .container,section.section-light .container{padding-left:0 !important;padding-right:0 !important}}
   </style>
 </head>
 <body>
@@ -81,7 +83,7 @@
   </article></div></div>
   <section class="section-dark"><div class="container">
     <span class="section-tag">Vivir en comunidad</span><h2 class="section-title">Reformar un baño en un bloque de vecinos: lo que hay que coordinar</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div style="max-width:none;margin:30px 0 0;">
       <div class="lg-vecinos-row"><div class="lg-vecinos-icon">1</div><div><p>Respetar los horarios de trabajo es clave para mantener la buena convivencia en las comunidades de Leganés. Las tareas más ruidosas, como el picado de azulejos o la retirada de la bañera, se concentran en las franjas horarias permitidas por la normativa municipal, evitando las primeras horas de la mañana y los periodos habituales de descanso de los vecinos.</p></div></div>
       <div class="lg-vecinos-row"><div class="lg-vecinos-icon">2</div><div><p>El uso del ascensor y el paso por el portal requieren una protección rigurosa. Cubrimos suelos, paredes de cabina y zonas de paso comunitario con materiales protectores para evitar golpes, manchas o arañazos durante el transporte de materiales y escombros. Al terminar cada jornada, limpiamos los accesos del edificio para no dejar restos de polvo ni suciedad.</p></div></div>
       <div class="lg-vecinos-row"><div class="lg-vecinos-icon">3</div><div><p>La comunicación previa evita molestias innecesarias en el edificio. Informamos a la comunidad sobre el inicio de la intervención colocando un aviso en el portal. Cuando resulta obligatorio cortar el suministro general de agua para enlazar las nuevas tuberías, coordinamos la actuación para que dure lo mínimo posible y avisamos a los vecinos con la suficiente antelación.</p></div></div>
@@ -108,7 +110,7 @@
   <section class="section-light"><div class="container">
     <span class="section-tag">Todo incluido</span><h2 class="section-title">¿Qué incluye nuestra reforma de baño?</h2>
     <p class="section-desc" style="color:#555;">Cada reforma de baño en Leganés se plantea a medida de la vivienda: no es lo mismo renovar el baño de un piso de los años 70 en Zarzaquemada que actualizar el de una vivienda nueva en Leganés Norte. Por eso, antes de empezar, visitamos tu casa, revisamos las instalaciones y te proponemos solo lo que tu baño necesita, con un presupuesto cerrado y un solo equipo que coordina todos los gremios de principio a fin.</p>
-    <div style="max-width:980px;margin:0 auto;">
+    <div style="max-width:none;margin:0;">
       <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Cambio de bañera por ducha</h3><p>En pisos de Zarzaquemada o San Nicasio sustituimos la bañera antigua por un plato a ras de suelo. Ganarás accesibilidad, seguridad diaria y una sensación de amplitud inmediata en tu cuarto de baño.</p></div></div>
       <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Renovación de tuberías antiguas</h3><p>Cambiamos las instalaciones originales de plomo o hierro en viviendas de La Fortuna y El Carrascal. Colocamos nuevas canalizaciones de fontanería y desagües para evitar fugas, humedades y problemas con la comunidad.</p></div></div>
       <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Alicatados para baños pequeños</h3><p>Instalamos revestimientos claros y modernos que multiplican la luminosidad en los baños compactos típicos de Leganés. Eliminamos azulejos desfasados aplicando materiales resistentes que facilitan la limpieza y mejoran el aislamiento frente a humedades.</p></div></div>
@@ -126,7 +128,7 @@
   </article></div>
   <section class="section-dark"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas de baño</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div style="max-width:none;margin:30px 0 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Cuánto cuesta reformar un baño?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">El precio depende del tamaño, los materiales y si hay que modificar instalaciones. Tras la visita te entregamos un presupuesto cerrado y detallado sin sorpresas.</p>
