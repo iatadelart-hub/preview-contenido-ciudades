@@ -9,7 +9,7 @@
   <title>Reforma de Baño en Leganés | Tadelart Reformas Madrid</title><meta name="description" content="Especialistas en reformas de baño en Leganés (Madrid). Presupuesto cerrado, diseño personalizado y obra coordinada de principio a fin. Pide tu visita sin compromiso."><meta name="robots" content="index,follow">
   <link rel="canonical" href="https://tadelart.com/reformas-bano-leganes">
   <meta property="og:type" content="website"><meta property="og:title" content="Reforma de Baño en Leganés | Tadelart Reformas Madrid"><meta property="og:description" content="Especialistas en reformas de baño en Leganés (Madrid). Presupuesto cerrado, diseño personalizado y obra coordinada de principio a fin. Pide tu visita sin compromiso.">
-  <meta property="og:image" content="img/landing/bano-lujo.jpg"><meta property="og:url" content="https://tadelart.com/reformas-bano-leganes"><meta property="og:site_name" content="Tadelart Obras y Reformas">
+  <meta property="og:image" content="img/landing/bano-real-hero.jpg"><meta property="og:url" content="https://tadelart.com/reformas-bano-leganes"><meta property="og:site_name" content="Tadelart Obras y Reformas">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/mobile-fix.css">
@@ -33,6 +33,69 @@
   .lg-incluye-icon{flex:0 0 58px;width:58px;height:58px;border-radius:12px;background:#faf8f2;border:1px solid rgba(212,175,55,.45);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700}
   .lg-incluye-row h3{margin:0 0 6px;font-size:1.28rem}
   .lg-incluye-row p{margin:0;color:#555;line-height:1.75}
+
+  /* LEGANÉS V4 */
+  .lg-vecinos-row{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.22);border-radius:12px;padding:26px 70px 26px 26px;margin-bottom:18px}
+  .lg-vecinos-row:last-child{margin-bottom:0;border:1px solid rgba(212,175,55,.22)}
+  .lg-vecinos-icon{flex:0 0 64px;width:64px;height:64px;font-size:1.5rem;box-shadow:0 0 0 6px rgba(212,175,55,.12)}
+  .lg-vecinos-row{position:relative}
+  .lg-vecinos-row::after{font-family:'Font Awesome 6 Free';font-weight:900;position:absolute;top:26px;right:24px;color:var(--gold);font-size:26px;opacity:.6}
+  .lg-vecinos-row:nth-child(1)::after{content:'\f017'}
+  .lg-vecinos-row:nth-child(2)::after{content:'\f3ed'}
+  .lg-vecinos-row:nth-child(3)::after{content:'\f0a1'}
+  .lg-timeline-list::before{left:31px}
+  .lg-timeline-num{width:64px;height:64px;font-size:1.5rem}
+  .lg-timeline-step{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:28px 30px;box-shadow:0 10px 28px rgba(0,0,0,.08);margin-bottom:24px;transition:transform .3s ease,box-shadow .3s ease}
+  .lg-timeline-step:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+  .lg-timeline-step:last-child{margin-bottom:0}
+  .lg-step-ico{float:right;color:var(--gold);font-size:28px;margin:2px 0 10px 14px}
+  .lg-incluye-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .lg-incluye-row{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:28px;box-shadow:0 8px 24px rgba(0,0,0,.06);border-top:3px solid transparent;transition:transform .3s ease,box-shadow .3s ease,border-top-color .3s ease}
+  .lg-incluye-row:hover{transform:translateY(-5px);border-top-color:var(--gold);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+  .lg-incluye-row:last-child{border:1px solid rgba(0,0,0,.08)}
+  @media(max-width:768px){.lg-incluye-grid{grid-template-columns:1fr}}
+
+  /* V4 — mejoras visuales: contraste, CTAs, jerarquía (sin tocar el copy) */
+  .hero-simple::before{background:linear-gradient(100deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.28) 100%)}
+  .blog-post-body h2{font-size:2.25rem;font-weight:800;color:#111827}
+  .blog-post-body h2::after{content:'';display:block;width:60px;height:4px;background:var(--gold);margin-top:12px}
+  .section-title::after{height:4px}
+  .blog-post-main-img{border:1px solid rgba(212,175,55,.55);box-shadow:0 14px 34px rgba(0,0,0,.20)}
+  .v4-band-grey{background:#F4F5F7}
+  .v4-grey-sec{background-color:#F4F5F7}
+  .v4-band-dark{background:#1E2229}
+  .v4-band-dark .blog-post-body{color:rgba(255,255,255,.88)}
+  .v4-band-dark .blog-post-body h2{color:#fff}
+  .v4-band-dark .blog-post-body p{color:rgba(255,255,255,.88)}
+  .v4-dark2{background-color:#1E2229!important}
+  .v4-lead{background:#fff;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:22px 24px;box-shadow:0 6px 22px rgba(0,0,0,.07);font-size:1.08rem}
+  .v4-cols{column-count:2;column-gap:44px}
+  .v4-cols p{break-inside:avoid}
+  .v4-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .v4-fig{position:relative;margin-bottom:0!important}
+  .v4-fig img{border:1px solid rgba(212,175,55,.55)!important;box-shadow:0 14px 34px rgba(0,0,0,.20);border-radius:8px 8px 0 0!important}
+  .v4-photo-tag{position:absolute;top:14px;left:14px;background:rgba(10,10,10,.88);color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.5px;padding:8px 14px;border-radius:20px;display:inline-flex;align-items:center;gap:8px}
+  .v4-caption{background:#1E2229;color:var(--gold)!important;font-size:.95rem!important;padding:14px 20px!important;border-radius:0 0 8px 8px;margin:0 0 6px!important;text-align:center;line-height:1.6}
+  .v4-btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:16px 30px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(212,175,55,.45);font-size:1rem;text-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .25s ease,box-shadow .25s ease}
+  .v4-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(212,175,55,.55);color:#fff}
+  .v4-phone{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--gold-dark);text-decoration:none}
+  .v4-cta-dark .v4-phone{color:var(--gold)}
+  .v4-cta-banner{background:#F4F5F7;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:56px 8%;text-align:center}
+  .v4-cta-banner h3{font-size:1.7rem;font-weight:800;margin:0 0 6px}
+  .v4-cta-dark{background:#1E2229;color:#fff;padding:64px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-dark h3{font-size:1.75rem;font-weight:800;margin:0 0 24px;color:#fff}
+  .v4-cta-note{margin:18px 0 0;color:rgba(255,255,255,.75);font-size:.98rem}
+  .v4-cta-note i{color:var(--gold);margin-right:8px}
+  .v4-cta-line{padding:46px 8%;text-align:center;background:#fff;border-top:1px solid rgba(0,0,0,.08)}
+  .v4-cta-line p{font-size:1.25rem;font-weight:700;margin:0 0 20px}
+  .v4-cta-preform{background:#F4F5F7;padding:42px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-preform p{font-size:1.2rem;font-weight:700;margin:0 0 10px}
+  .v4-cta-preform .v4-phone{color:var(--gold-dark)}
+  .v4-cta-row{display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:22px}
+  .v4-faq details summary::after{content:'\f078';font-family:'Font Awesome 6 Free';font-weight:900;float:right;color:var(--gold);margin-left:12px}
+  @media(max-width:900px){.v4-cols{column-count:1}}
+  @media(max-width:560px){.v4-cta-banner h3,.v4-cta-dark h3{font-size:1.35rem}.v4-btn{padding:14px 22px;font-size:.92rem}.v4-photo-tag{font-size:.78rem;top:10px;left:10px}}
+
   </style>
 </head>
 <body>
@@ -54,7 +117,7 @@
       <li class="mobile-menu-logo-item"><img src="logo tadelart blanco.png" alt="Tadelart Logo"></li>
     </ul>
   </header>
-<section class="hero-simple" style="background-image:url('img/landing/bano-lujo.jpg');">
+<section class="hero-simple" style="background-image:url('img/landing/bano-real-hero.jpg');">
     <div class="hero-simple-content">
       <span class="section-tag">Leganés · Madrid</span>
       <h1>Reforma de Baño en Leganés</h1><p>Transformamos los baños pequeños y las bañeras antiguas de los pisos de los años 60 y 70 en Leganés en espacios cómodos y modernos, con ducha a ras de suelo.</p>
@@ -64,15 +127,15 @@
       </div>
     </div>
   </section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-band-grey"><div class="blog-post-container"><article class="blog-post-body">
     <div class="blog-post-main-img"><img src="img/landing/bano-antes.jpg" alt="Baño antiguo antes de la reforma en Leganés, con bañera y alicatado de los años 70"></div>
-    <p>Un baño bien reformado mejora el confort diario y aporta valor a tu vivienda, y en Leganés cada barrio pide una reforma distinta. En Zarzaquemada, San Nicasio, La Fortuna y El Carrascal abundan los pisos de los años 60 y 70 que piden renovar distribuciones antiguas e instalaciones originales de fontanería y electricidad. En las zonas con edificación más reciente, como Leganés Norte o Arroyo Culebro, los trabajos se orientan a actualizar acabados y modernizar el equipamiento. En Tadelart Reformas coordinamos todos los gremios con un solo equipo para que vivas la transformación sin complicaciones.</p>
-<p>Cambiar la bañera por un plato de ducha a ras de suelo es la reforma más pedida para ganar espacio en los baños más ajustados de Leganés. Al combinarla con sanitarios suspendidos, grifería empotrada y un mueble a medida con buena iluminación LED, se consigue una sensación de amplitud inmediata. El resultado es un espacio accesible, seguro y pensado para el día a día.</p>
+    <p class="v4-lead">Un baño bien reformado mejora el confort diario y aporta valor a tu vivienda, y en Leganés cada barrio pide una reforma distinta. En Zarzaquemada, San Nicasio, La Fortuna y El Carrascal abundan los pisos de los años 60 y 70 que piden renovar distribuciones antiguas e instalaciones originales de fontanería y electricidad. En las zonas con edificación más reciente, como Leganés Norte o Arroyo Culebro, los trabajos se orientan a actualizar acabados y modernizar el equipamiento. En Tadelart Reformas coordinamos todos los gremios con un solo equipo para que vivas la transformación sin complicaciones.</p>
+<div class="v4-cols"><p>Cambiar la bañera por un plato de ducha a ras de suelo es la reforma más pedida para ganar espacio en los baños más ajustados de Leganés. Al combinarla con sanitarios suspendidos, grifería empotrada y un mueble a medida con buena iluminación LED, se consigue una sensación de amplitud inmediata. El resultado es un espacio accesible, seguro y pensado para el día a día.</p>
 <p>Trabajamos en todos los barrios de Leganés: centro, San Nicasio, Zarzaquemada, El Carrascal, Leganés Norte, La Fortuna, Arroyo Culebro y Solagua, y zonas colindantes. Conocemos las viviendas típicas de la zona, desde pisos de los años 60 y 70 en bloques de ladrillo visto hasta adosados y chalets de las zonas más nuevas.</p>
 <p>Muchos cuartos de baño en Leganés conservan las instalaciones originales de hace décadas. Es habitual encontrar bañeras viejas difíciles de usar, alicatados deteriorados y humedades provocadas por juntas gastadas. Además, en muchas viviendas se trata de espacios reducidos, oscuros y con escasa ventilación, donde las tuberías antiguas de plomo o hierro pueden dar problemas de filtraciones en cualquier momento si no se renuevan a tiempo.</p>
-<p>En TADELART planteamos la reforma de baño con un enfoque práctico y sin sorpresas. Realizamos una visita técnica a tu vivienda en Leganés para evaluar el estado real de las instalaciones y entregarte un presupuesto cerrado. Un solo equipo coordina todos los gremios necesarios para la obra, garantizando una ejecución limpia, organizada y con el máximo cuidado hacia las zonas comunes y tus vecinos.</p>
-  </article></div>
-  <section class="section-dark"><div class="container">
+<p>En TADELART planteamos la reforma de baño con un enfoque práctico y sin sorpresas. Realizamos una visita técnica a tu vivienda en Leganés para evaluar el estado real de las instalaciones y entregarte un presupuesto cerrado. Un solo equipo coordina todos los gremios necesarios para la obra, garantizando una ejecución limpia, organizada y con el máximo cuidado hacia las zonas comunes y tus vecinos.</p></div>
+  </article></div></div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Vivir en comunidad</span><h2 class="section-title">Reformar un baño en un bloque de vecinos: lo que hay que coordinar</h2>
     <div style="max-width:900px;margin:30px auto 0;">
       <div class="lg-vecinos-row"><div class="lg-vecinos-icon">1</div><div><p>Respetar los horarios de trabajo es clave para mantener la buena convivencia en las comunidades de Leganés. Las tareas más ruidosas, como el picado de azulejos o la retirada de la bañera, se concentran en las franjas horarias permitidas por la normativa municipal, evitando las primeras horas de la mañana y los periodos habituales de descanso de los vecinos.</p></div></div>
@@ -80,45 +143,67 @@
       <div class="lg-vecinos-row"><div class="lg-vecinos-icon">3</div><div><p>La comunicación previa evita molestias innecesarias en el edificio. Informamos a la comunidad sobre el inicio de la intervención colocando un aviso en el portal. Cuando resulta obligatorio cortar el suministro general de agua para enlazar las nuevas tuberías, coordinamos la actuación para que dure lo mínimo posible y avisamos a los vecinos con la suficiente antelación.</p></div></div>
     </div>
   </div></section>
-  <section class="section-light"><div class="container">
+  <div class="v4-cta-banner">
+    <h3>¿Tienes un proyecto en mente en Leganés?</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <section class="section-light v4-grey-sec"><div class="container">
     <span class="section-tag">Nuestro Método</span><h2 class="section-title">Cómo reformamos tu baño</h2>
     <p class="section-desc">Un proceso claro en 4 pasos para que vivas tu reforma con total tranquilidad desde la primera visita hasta la entrega.</p>
     <div class="lg-timeline-list">
-      <div class="lg-timeline-step"><div class="lg-timeline-num">01</div><h3>Visita y evaluación</h3><p>Visitamos tu piso en Leganés, revisamos el estado de las tuberías y las bajantes, medimos el baño y comprobamos si la bañera se puede cambiar por una ducha a ras de suelo sin obras extra. Así detectamos humedades ocultas antes de empezar.</p></div>
-      <div class="lg-timeline-step"><div class="lg-timeline-num">02</div><h3>Diseño y presupuesto cerrado</h3><p>Te proponemos la distribución y los materiales que mejor encajan en tu baño, con un presupuesto detallado y CERRADO antes de empezar. Sabes desde el primer día qué incluye la reforma y qué no, sin sorpresas a mitad de obra.</p></div>
-      <div class="lg-timeline-step"><div class="lg-timeline-num">03</div><h3>Demolición y ejecución</h3><p>Demolición controlada en los horarios que permite la comunidad, retirada de escombros por el ascensor protegiendo las zonas comunes, y fontanería, alicatado y electricidad coordinados por un solo equipo.</p></div>
-      <div class="lg-timeline-step"><div class="lg-timeline-num">04</div><h3>Entrega y revisión final</h3><p>Entregamos el baño limpio y terminado, con la ducha, los sanitarios y la grifería funcionando, y revisamos contigo cada detalle antes de dar la obra por terminada.</p></div>
+      <div class="lg-timeline-step"><div class="lg-timeline-num">01</div><i class="fa-solid fa-magnifying-glass lg-step-ico"></i><h3>Visita y evaluación</h3><p>Visitamos tu piso en Leganés, revisamos el estado de las tuberías y las bajantes, medimos el baño y comprobamos si la bañera se puede cambiar por una ducha a ras de suelo sin obras extra. Así detectamos humedades ocultas antes de empezar.</p></div>
+      <div class="lg-timeline-step"><div class="lg-timeline-num">02</div><i class="fa-solid fa-pen-ruler lg-step-ico"></i><h3>Diseño y presupuesto cerrado</h3><p>Te proponemos la distribución y los materiales que mejor encajan en tu baño, con un presupuesto detallado y CERRADO antes de empezar. Sabes desde el primer día qué incluye la reforma y qué no, sin sorpresas a mitad de obra.</p></div>
+      <div class="lg-timeline-step"><div class="lg-timeline-num">03</div><i class="fa-solid fa-hammer lg-step-ico"></i><h3>Demolición y ejecución</h3><p>Demolición controlada en los horarios que permite la comunidad, retirada de escombros por el ascensor protegiendo las zonas comunes, y fontanería, alicatado y electricidad coordinados por un solo equipo.</p></div>
+      <div class="lg-timeline-step"><div class="lg-timeline-num">04</div><i class="fa-solid fa-clipboard-check lg-step-ico"></i><h3>Entrega y revisión final</h3><p>Entregamos el baño limpio y terminado, con la ducha, los sanitarios y la grifería funcionando, y revisamos contigo cada detalle antes de dar la obra por terminada.</p></div>
     </div>
   </div></section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-cta-dark">
+    <h3>Sin sorpresas en el precio final ni retrasos en la entrega</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-calendar-check"></i>Pide tu visita gratuita</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+    <p class="v4-cta-note"><i class="fa-solid fa-clock"></i>Respuesta en menos de 24 horas</p>
+  </div>
+  <div class="v4-band-dark"><div class="blog-post-container"><article class="blog-post-body">
     <h2>Reformar el baño en Leganés: lo que hay que saber</h2>
-    <p>En muchas viviendas de los años 60 y 70 en Leganés, los baños conservan sanitarios voluminosos, azulejos antiguos e instalaciones de fontanería originales que conviene sustituir por seguridad. La reforma más pedida en estos pisos es cambiar la vieja bañera por un plato de ducha a ras de suelo, lo que facilita el acceso y aprovecha mejor el espacio. Renovar las tuberías antiguas durante la obra previene humedades y evita futuros problemas con la comunidad.</p>
+    <div class="v4-cols"><p>En muchas viviendas de los años 60 y 70 en Leganés, los baños conservan sanitarios voluminosos, azulejos antiguos e instalaciones de fontanería originales que conviene sustituir por seguridad. La reforma más pedida en estos pisos es cambiar la vieja bañera por un plato de ducha a ras de suelo, lo que facilita el acceso y aprovecha mejor el espacio. Renovar las tuberías antiguas durante la obra previene humedades y evita futuros problemas con la comunidad.</p>
     <p>Para ganar metros en un baño pequeño, la planificación es clave. Los muebles a medida, los sanitarios suspendidos, las mamparas de cristal transparente y la luz LED liberan espacio visual y de paso. La grifería empotrada en ducha y lavabo despeja las paredes y facilita una limpieza mucho más rápida.</p>
     <p>En los bloques de pisos con muchos vecinos es fundamental cuidar la logística: respetar los horarios de descanso, coordinar el uso del ascensor y proteger las zonas comunes del edificio. En las viviendas más nuevas de Leganés Norte, Solagua o Arroyo Culebro, donde los baños suelen ser más amplios, la reforma suele centrarse en actualizar la estética y el equipamiento.</p>
     <p>La antigüedad de la vivienda marca las necesidades reales de cada reforma en Leganés. En barrios con pisos construidos en los años 60 y 70, como Zarzaquemada, San Nicasio, La Fortuna y El Carrascal, lo habitual es retirar la bañera antigua, sustituir las tuberías originales y sanear alicatados deteriorados. En cambio, en zonas más recientes como Leganés Norte, Arroyo Culebro o Solagua, los baños suelen requerir una actualización estética, mejora de sanitarios o una distribución más funcional.</p>
-    <p>Al iniciar los trabajos en fincas antiguas, cambiar las tuberías viejas de fontanería y desagües evita filtraciones futuras hacia los pisos inferiores. En un bloque residencial es imprescindible seguir un orden estricto de trabajo: programar y avisar con antelación los cortes generales de agua para conectar las nuevas tomas, gestionar la retirada rápida de escombros y mantener siempre despejados y limpios los accesos del edificio.</p>
-  </article></div>
-  <section class="section-light"><div class="container">
+    <p>Al iniciar los trabajos en fincas antiguas, cambiar las tuberías viejas de fontanería y desagües evita filtraciones futuras hacia los pisos inferiores. En un bloque residencial es imprescindible seguir un orden estricto de trabajo: programar y avisar con antelación los cortes generales de agua para conectar las nuevas tomas, gestionar la retirada rápida de escombros y mantener siempre despejados y limpios los accesos del edificio.</p></div>
+  </article></div></div>
+  <section class="section-light v4-grey-sec"><div class="container">
     <span class="section-tag">Todo incluido</span><h2 class="section-title">¿Qué incluye nuestra reforma de baño?</h2>
     <p class="section-desc" style="color:#555;">Cada reforma de baño en Leganés se plantea a medida de la vivienda: no es lo mismo renovar el baño de un piso de los años 70 en Zarzaquemada que actualizar el de una vivienda nueva en Leganés Norte. Por eso, antes de empezar, visitamos tu casa, revisamos las instalaciones y te proponemos solo lo que tu baño necesita, con un presupuesto cerrado y un solo equipo que coordina todos los gremios de principio a fin.</p>
-    <div style="max-width:900px;margin:0 auto;">
-      <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Cambio de bañera por ducha</h3><p>En pisos de Zarzaquemada o San Nicasio sustituimos la bañera antigua por un plato a ras de suelo. Ganarás accesibilidad, seguridad diaria y una sensación de amplitud inmediata en tu cuarto de baño.</p></div></div>
-      <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Renovación de tuberías antiguas</h3><p>Cambiamos las instalaciones originales de plomo o hierro en viviendas de La Fortuna y El Carrascal. Colocamos nuevas canalizaciones de fontanería y desagües para evitar fugas, humedades y problemas con la comunidad.</p></div></div>
-      <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Alicatados para baños pequeños</h3><p>Instalamos revestimientos claros y modernos que multiplican la luminosidad en los baños compactos típicos de Leganés. Eliminamos azulejos desfasados aplicando materiales resistentes que facilitan la limpieza y mejoran el aislamiento frente a humedades.</p></div></div>
-      <div class="lg-incluye-row"><div class="lg-incluye-icon">✓</div><div><h3>Iluminación, ventilación y almacenaje</h3><p>Diseñamos muebles a medida e iluminación integrada para aprovechar cada rincón en pisos de Leganés Norte o Arroyo Culebro. Incorporamos sistemas de extracción eficientes que eliminan vahos y renuevan el aire continuamente.</p></div></div>
+    <div class="lg-incluye-grid" style="max-width:980px;margin:0 auto;">
+      <div class="lg-incluye-row"><div class="lg-incluye-icon"><i class="fa-solid fa-shower"></i><span class="v4-sr">✓</span></div><div><h3>Cambio de bañera por ducha</h3><p>En pisos de Zarzaquemada o San Nicasio sustituimos la bañera antigua por un plato a ras de suelo. Ganarás accesibilidad, seguridad diaria y una sensación de amplitud inmediata en tu cuarto de baño.</p></div></div>
+      <div class="lg-incluye-row"><div class="lg-incluye-icon"><i class="fa-solid fa-wrench"></i><span class="v4-sr">✓</span></div><div><h3>Renovación de tuberías antiguas</h3><p>Cambiamos las instalaciones originales de plomo o hierro en viviendas de La Fortuna y El Carrascal. Colocamos nuevas canalizaciones de fontanería y desagües para evitar fugas, humedades y problemas con la comunidad.</p></div></div>
+      <div class="lg-incluye-row"><div class="lg-incluye-icon"><i class="fa-solid fa-layer-group"></i><span class="v4-sr">✓</span></div><div><h3>Alicatados para baños pequeños</h3><p>Instalamos revestimientos claros y modernos que multiplican la luminosidad en los baños compactos típicos de Leganés. Eliminamos azulejos desfasados aplicando materiales resistentes que facilitan la limpieza y mejoran el aislamiento frente a humedades.</p></div></div>
+      <div class="lg-incluye-row"><div class="lg-incluye-icon"><i class="fa-solid fa-lightbulb"></i><span class="v4-sr">✓</span></div><div><h3>Iluminación, ventilación y almacenaje</h3><p>Diseñamos muebles a medida e iluminación integrada para aprovechar cada rincón en pisos de Leganés Norte o Arroyo Culebro. Incorporamos sistemas de extracción eficientes que eliminan vahos y renuevan el aire continuamente.</p></div></div>
     </div>
   </div></section>
 <div class="blog-post-container"><article class="blog-post-body">
     <h2>Proyectos reales en Leganés</h2>
     <p>Estos dos ejemplos muestran el tipo de trabajo que más nos piden en Leganés: por un lado, un baño amplio y luminoso para viviendas nuevas, y por otro, la ducha a ras de suelo que sustituye a la bañera en los pisos de los años 60 y 70. En ambos casos el planteamiento es el mismo: medir bien el espacio, renovar lo que está viejo por dentro y dejar un acabado limpio y fácil de mantener en el día a día.</p>
-    <div class="blog-single-image" style="margin:20px 0;text-align:center;"><img src="img/landing/bano-moderno.jpg" alt="Baño moderno y luminoso reformado por Tadelart en Leganés" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">Baño moderno y luminoso, con ducha amplia y acabados claros: el resultado que buscan quienes actualizan el baño de una vivienda nueva en Leganés Norte, Arroyo Culebro o Solagua.</p>
-    <div class="blog-single-image" style="margin:30px 0;text-align:center;"><img src="img/landing/bano-ducha.jpg" alt="Ducha a ras de suelo con mampara de cristal en un baño reformado en Leganés" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">Ducha a ras de suelo con mampara de cristal y grifería empotrada: el cambio de bañera por ducha que más piden los pisos de los años 60 y 70 de Zarzaquemada, San Nicasio, La Fortuna y El Carrascal.</p>
+    <div class="blog-single-image v4-fig" style="margin:20px 0;text-align:center;"><img src="img/landing/bano-moderno.jpg" alt="Baño moderno y luminoso reformado por Tadelart en Leganés" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-bath"></i>Baño · Leganés</span></div>
+    <p class="v4-caption">Baño moderno y luminoso, con ducha amplia y acabados claros: el resultado que buscan quienes actualizan el baño de una vivienda nueva en Leganés Norte, Arroyo Culebro o Solagua.</p>
+    <div class="blog-single-image v4-fig" style="margin:30px 0;text-align:center;"><img src="img/landing/bano-ducha.jpg" alt="Ducha a ras de suelo con mampara de cristal en un baño reformado en Leganés" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-bath"></i>Baño · Leganés</span></div>
+    <p class="v4-caption">Ducha a ras de suelo con mampara de cristal y grifería empotrada: el cambio de bañera por ducha que más piden los pisos de los años 60 y 70 de Zarzaquemada, San Nicasio, La Fortuna y El Carrascal.</p>
   </article></div>
-  <section class="section-dark"><div class="container">
+  <div class="v4-cta-line">
+    <p>¿Quieres un resultado así en tu baño?</p>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas de baño</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div class="v4-faq" style="max-width:900px;margin:30px auto 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Cuánto cuesta reformar un baño?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">El precio depende del tamaño, los materiales y si hay que modificar instalaciones. Tras la visita te entregamos un presupuesto cerrado y detallado sin sorpresas.</p>
@@ -157,6 +242,10 @@
         </details>
 </div>
   </div></section>
+  <div class="v4-cta-preform">
+    <p>¿Tienes alguna otra duda sobre tu reforma?</p>
+    <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>Llámanos al 609 102 087</a>
+  </div>
 <!-- SECTION: CONTACTO (idéntico al index.html para que JS lo trate igual) -->
   <section class="contact-section" id="contacto">
     <div class="contact-grid">
