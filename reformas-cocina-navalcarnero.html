@@ -35,6 +35,61 @@
   @media(max-width:900px){.nv-metodo-steps{grid-template-columns:1fr 1fr}}
   @media(max-width:768px){.nv-barrios-panels{grid-template-columns:1fr}}
   @media(max-width:560px){.nv-metodo-steps{grid-template-columns:1fr}}
+
+  /* NAVALCARNERO V4 */
+  .nv-panel{background:#fff;border:1px solid rgba(0,0,0,.08);border-top:3px solid var(--gold);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.08);transition:transform .3s ease,box-shadow .3s ease}
+  .nv-panel:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+  .nv-panel h3 i{color:var(--gold);margin-right:10px}
+  .nv-check-item{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:10px;padding:28px;box-shadow:0 8px 24px rgba(0,0,0,.06);margin-bottom:20px;border-top:3px solid transparent;transition:transform .3s ease,box-shadow .3s ease,border-top-color .3s ease}
+  .nv-check-item:hover{transform:translateY(-5px);border-top-color:var(--gold);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+  .nv-check-item:last-child{margin-bottom:0;border:1px solid rgba(0,0,0,.08)}
+  .nv-check{flex:0 0 58px;width:58px;height:58px;font-size:24px;box-shadow:0 4px 12px rgba(212,175,55,.4)}
+  .nv-metodo-step{background:#262b33;border:1px solid rgba(212,175,55,.25);border-radius:12px;padding:30px 26px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+  .nv-metodo-num{font-size:3.5rem;font-weight:900}
+  .nv-metodo-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .nv-metodo-ico{flex:0 0 56px;width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:24px}
+
+  /* V4 — mejoras visuales: contraste, CTAs, jerarquía (sin tocar el copy) */
+  .hero-simple::before{background:linear-gradient(100deg,rgba(10,10,10,.88) 0%,rgba(10,10,10,.55) 55%,rgba(10,10,10,.28) 100%)}
+  .blog-post-body h2{font-size:2.25rem;font-weight:800;color:#111827}
+  .blog-post-body h2::after{content:'';display:block;width:60px;height:4px;background:var(--gold);margin-top:12px}
+  .section-title::after{height:4px}
+  .blog-post-main-img{border:1px solid rgba(212,175,55,.55);box-shadow:0 14px 34px rgba(0,0,0,.20)}
+  .v4-band-grey{background:#F4F5F7}
+  .v4-grey-sec{background-color:#F4F5F7}
+  .v4-band-dark{background:#1E2229}
+  .v4-band-dark .blog-post-body{color:rgba(255,255,255,.88)}
+  .v4-band-dark .blog-post-body h2{color:#fff}
+  .v4-band-dark .blog-post-body p{color:rgba(255,255,255,.88)}
+  .v4-dark2{background-color:#1E2229!important}
+  .v4-lead{background:#fff;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:22px 24px;box-shadow:0 6px 22px rgba(0,0,0,.07);font-size:1.08rem}
+  .v4-cols{column-count:2;column-gap:44px}
+  .v4-cols p{break-inside:avoid}
+  .v4-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .v4-fig{position:relative;margin-bottom:0!important}
+  .v4-fig img{border:1px solid rgba(212,175,55,.55)!important;box-shadow:0 14px 34px rgba(0,0,0,.20);border-radius:8px 8px 0 0!important}
+  .v4-photo-tag{position:absolute;top:14px;left:14px;background:rgba(10,10,10,.88);color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.5px;padding:8px 14px;border-radius:20px;display:inline-flex;align-items:center;gap:8px}
+  .v4-caption{background:#1E2229;color:var(--gold)!important;font-size:.95rem!important;padding:14px 20px!important;border-radius:0 0 8px 8px;margin:0 0 6px!important;text-align:center;line-height:1.6}
+  .v4-btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:16px 30px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(212,175,55,.45);font-size:1rem;text-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .25s ease,box-shadow .25s ease}
+  .v4-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(212,175,55,.55);color:#fff}
+  .v4-phone{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--gold-dark);text-decoration:none}
+  .v4-cta-dark .v4-phone{color:var(--gold)}
+  .v4-cta-banner{background:#F4F5F7;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);padding:56px 8%;text-align:center}
+  .v4-cta-banner h3{font-size:1.7rem;font-weight:800;margin:0 0 6px}
+  .v4-cta-dark{background:#1E2229;color:#fff;padding:64px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-dark h3{font-size:1.75rem;font-weight:800;margin:0 0 24px;color:#fff}
+  .v4-cta-note{margin:18px 0 0;color:rgba(255,255,255,.75);font-size:.98rem}
+  .v4-cta-note i{color:var(--gold);margin-right:8px}
+  .v4-cta-line{padding:46px 8%;text-align:center;background:#fff;border-top:1px solid rgba(0,0,0,.08)}
+  .v4-cta-line p{font-size:1.25rem;font-weight:700;margin:0 0 20px}
+  .v4-cta-preform{background:#F4F5F7;padding:42px 8%;text-align:center;border-top:3px solid var(--gold)}
+  .v4-cta-preform p{font-size:1.2rem;font-weight:700;margin:0 0 10px}
+  .v4-cta-preform .v4-phone{color:var(--gold-dark)}
+  .v4-cta-row{display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:22px}
+  .v4-faq details summary::after{content:'\f078';font-family:'Font Awesome 6 Free';font-weight:900;float:right;color:var(--gold);margin-left:12px}
+  @media(max-width:900px){.v4-cols{column-count:1}}
+  @media(max-width:560px){.v4-cta-banner h3,.v4-cta-dark h3{font-size:1.35rem}.v4-btn{padding:14px 22px;font-size:.92rem}.v4-photo-tag{font-size:.78rem;top:10px;left:10px}}
+
   </style>
 </head>
 <body>
@@ -66,59 +121,81 @@
       </div>
     </div>
   </section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-band-grey"><div class="blog-post-container"><article class="blog-post-body">
     <div class="blog-post-main-img"><img src="img/landing/cocina-detalle.jpg" alt="Detalle de reforma de cocina en Navalcarnero por Tadelart"></div>
-    <p>La cocina es el corazón del hogar, el lugar donde compartimos momentos diarios y disfrutamos en familia. En Navalcarnero, las necesidades varían según la zona: no requiere el mismo planteamiento un piso en el centro junto a la Plaza de Segovia que un adosado en El Pinar o La Dehesa. En Tadelart Reformas entendemos esa diversidad y diseñamos espacios funcionales para cada tipo de hogar. Nos ocupamos de todo el proceso para que la reforma de tu cocina sea sencilla y totalmente transparente.</p>
-<p>Combinamos muebles a medida hasta el techo con encimeras resistentes de cuarzo, Dekton, granito o porcelánico, optimizando el espacio tanto en las cocinas cerradas del casco como en las grandes estancias de los chalets. En Tadelart Reformas un solo equipo coordina todos los gremios para que el trabajo avance sin demoras. De este modo, te entregamos un proyecto impecable con visita gratuita y presupuesto cerrado antes de empezar las obras.</p>
+    <p class="v4-lead">La cocina es el corazón del hogar, el lugar donde compartimos momentos diarios y disfrutamos en familia. En Navalcarnero, las necesidades varían según la zona: no requiere el mismo planteamiento un piso en el centro junto a la Plaza de Segovia que un adosado en El Pinar o La Dehesa. En Tadelart Reformas entendemos esa diversidad y diseñamos espacios funcionales para cada tipo de hogar. Nos ocupamos de todo el proceso para que la reforma de tu cocina sea sencilla y totalmente transparente.</p>
+<div class="v4-cols"><p>Combinamos muebles a medida hasta el techo con encimeras resistentes de cuarzo, Dekton, granito o porcelánico, optimizando el espacio tanto en las cocinas cerradas del casco como en las grandes estancias de los chalets. En Tadelart Reformas un solo equipo coordina todos los gremios para que el trabajo avance sin demoras. De este modo, te entregamos un proyecto impecable con visita gratuita y presupuesto cerrado antes de empezar las obras.</p>
 <p>Trabajamos en todo Navalcarnero: casco histórico y centro, El Pinar, La Dehesa, La Estación y sus urbanizaciones. Conocemos las viviendas típicas de la zona, desde pisos en el casco hasta adosados y chalets de las zonas más nuevas y de las urbanizaciones.</p>
 <p>Las cocinas del casco histórico y del centro suelen ser cerradas, pequeñas y con poca luz: una ventana pequeña, un pasillo estrecho y muebles viejos que no aprovechan ni un rincón. En las casas de pueblo de más de 50 años se suman las instalaciones antiguas, con tuberías y cableado que ya no dan para una cocina de hoy, con más electrodomésticos y más enchufes. En los chalets y adosados de El Pinar, La Dehesa, el Barrio del Cid y La Estación el problema es el contrario: hay metros de sobra, pero la cocina quedó anticuada, separada del salón y sin conexión con el jardín, y se echa en falta una isla o una península donde cocinar y estar con la familia a la vez.</p>
-<p>Por eso en Tadelart no proponemos la misma cocina para todas las casas. Empezamos con una visita gratuita a tu vivienda, medimos el espacio, revisamos el estado de la fontanería y la electricidad y escuchamos cómo usas la cocina cada día. A partir de ahí diseñamos una propuesta a medida, con un presupuesto cerrado antes de empezar y un solo equipo que coordina todos los gremios, para que la obra avance sin parones y la cocina te la entreguemos limpia y lista para usar.</p>
-  </article></div>
+<p>Por eso en Tadelart no proponemos la misma cocina para todas las casas. Empezamos con una visita gratuita a tu vivienda, medimos el espacio, revisamos el estado de la fontanería y la electricidad y escuchamos cómo usas la cocina cada día. A partir de ahí diseñamos una propuesta a medida, con un presupuesto cerrado antes de empezar y un solo equipo que coordina todos los gremios, para que la obra avance sin parones y la cocina te la entreguemos limpia y lista para usar.</p></div>
+  </article></div></div>
   <section class="section-light"><div class="container">
     <span class="section-tag">Navalcarnero · Madrid</span><h2 class="section-title">Qué cocina pide cada barrio de Navalcarnero</h2>
     <div class="nv-barrios-panels">
-      <div class="nv-panel"><h3>El casco y el centro</h3><p>En el casco histórico y el centro, junto a la Plaza de Segovia, mandan las cocinas pequeñas y cerradas de pisos y casas de pueblo. Aquí la reforma que más se pide es abrir la cocina al salón tirando un tabique, para ganar luz natural y metros de encimera, y aprovechar la altura con muebles a medida hasta el techo. Cada rincón cuenta: un mueble extraíble, una despensa bien pensada y una buena iluminación cambian por completo una cocina que antes parecía imposible.</p></div>
-      <div class="nv-panel"><h3>El Pinar, La Dehesa y La Estación</h3><p>En El Pinar, La Dehesa, el Barrio del Cid y La Estación la historia es otra. Son chalets pareados, independientes y adosados con superficie de sobra, y lo que se busca es una cocina amplia y abierta, con isla o península central, zona para desayunar y salida directa al jardín. Aquí el trabajo está en ordenar bien tanto espacio: una zona de cocción cómoda, almacenaje a medida y una transición fluida hacia el salón y el exterior, sin que la cocina se convierta en un pasillo grande y vacío.</p></div>
+      <div class="nv-panel"><h3><i class="fa-solid fa-city"></i>El casco y el centro</h3><p>En el casco histórico y el centro, junto a la Plaza de Segovia, mandan las cocinas pequeñas y cerradas de pisos y casas de pueblo. Aquí la reforma que más se pide es abrir la cocina al salón tirando un tabique, para ganar luz natural y metros de encimera, y aprovechar la altura con muebles a medida hasta el techo. Cada rincón cuenta: un mueble extraíble, una despensa bien pensada y una buena iluminación cambian por completo una cocina que antes parecía imposible.</p></div>
+      <div class="nv-panel"><h3><i class="fa-solid fa-house"></i>El Pinar, La Dehesa y La Estación</h3><p>En El Pinar, La Dehesa, el Barrio del Cid y La Estación la historia es otra. Son chalets pareados, independientes y adosados con superficie de sobra, y lo que se busca es una cocina amplia y abierta, con isla o península central, zona para desayunar y salida directa al jardín. Aquí el trabajo está en ordenar bien tanto espacio: una zona de cocción cómoda, almacenaje a medida y una transición fluida hacia el salón y el exterior, sin que la cocina se convierta en un pasillo grande y vacío.</p></div>
     </div>
     <p class="nv-barrios-close">No hay dos casas iguales en Navalcarnero, y por eso tampoco hay dos cocinas iguales en Tadelart. En la visita gratuita vemos tu vivienda, medimos, revisamos las instalaciones y te proponemos la distribución que encaja con tu casa y con tu forma de vivirla, con un presupuesto cerrado antes de empezar. Da igual que sea un piso del casco o un chalet de El Pinar: el proyecto se hace a medida de tu casa, no al revés.</p>
   </div></section>
-  <div class="blog-post-container"><article class="blog-post-body">
+  <div class="v4-cta-banner">
+    <h3>¿Tienes un proyecto en mente en Navalcarnero?</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <div class="v4-band-dark"><div class="blog-post-container"><article class="blog-post-body">
     <h2>Reformar la cocina en Navalcarnero: lo que hay que saber</h2>
-    <p>En los pisos del casco histórico y el centro, así como en las casas de pueblo de más de 50 años, es habitual encontrar cocinas cerradas y de dimensiones reducidas. La reforma más pedida en estas viviendas es abrir la cocina al salón, tirando tabiques para ganar luz natural y metros útiles de encimera.</p>
+    <div class="v4-cols"><p>En los pisos del casco histórico y el centro, así como en las casas de pueblo de más de 50 años, es habitual encontrar cocinas cerradas y de dimensiones reducidas. La reforma más pedida en estas viviendas es abrir la cocina al salón, tirando tabiques para ganar luz natural y metros útiles de encimera.</p>
     <p>En los chalets pareados, independientes y adosados de El Pinar, La Dehesa o el Barrio del Cid, la superficie permite integrar islas o penínsulas centrales. Ahí se busca exprimir la amplitud con muebles a medida hasta el techo y facilitar la conexión con las zonas verdes o el jardín.</p>
     <p>Antes de arrancar la obra, conviene revisar el estado de las instalaciones de fontanería y electricidad, sobre todo en las construcciones más antiguas. Cambiar la distribución solo merece la pena cuando la nueva organización mejora el día a día. Para estudiar las posibilidades reales de tu vivienda, hacemos una visita gratuita y lo detallamos todo en un presupuesto cerrado.</p>
     <p>En las viviendas más antiguas lo primero es mirar lo que no se ve. Antes de decidir la distribución conviene revisar las tuberías, los desagües y el cuadro eléctrico, porque una cocina nueva con instalaciones viejas acaba dando problemas a los pocos meses. También hay que comprobar qué tabiques se pueden tirar y cuáles son muros de carga o paredes maestras que no se deben tocar. En la visita gratuita miramos todo esto en tu casa y te decimos qué se puede hacer de verdad y qué no, sin proponerte una reforma que luego no se pueda ejecutar.</p>
-    <p>Los materiales también cambian según la cocina. En las cocinas pequeñas del casco convienen muebles a medida hasta el techo, que ganan almacenaje sin robar suelo, y encimeras resistentes y fáciles de limpiar, como el cuarzo o el porcelánico, que aguantan el uso diario sin manchas. En los chalets, con más superficie, una isla o una península en Dekton o granito se convierte en el centro de la casa, y la luz LED bajo los muebles altos y unos focos bien puestos hacen que la cocina se vea más grande y se trabaje mejor. Te asesoramos en cada material y la decisión final siempre es tuya.</p>
-  </article></div>
-  <section class="section-light"><div class="container">
+    <p>Los materiales también cambian según la cocina. En las cocinas pequeñas del casco convienen muebles a medida hasta el techo, que ganan almacenaje sin robar suelo, y encimeras resistentes y fáciles de limpiar, como el cuarzo o el porcelánico, que aguantan el uso diario sin manchas. En los chalets, con más superficie, una isla o una península en Dekton o granito se convierte en el centro de la casa, y la luz LED bajo los muebles altos y unos focos bien puestos hacen que la cocina se vea más grande y se trabaje mejor. Te asesoramos en cada material y la decisión final siempre es tuya.</p></div>
+  </article></div></div>
+  <section class="section-light v4-grey-sec"><div class="container">
     <span class="section-tag">Todo incluido</span><h2 class="section-title">¿Qué incluye nuestra reforma de cocina?</h2>
     <div style="max-width:900px;margin:36px auto 0;">
-      <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Diseño personalizado</h3><p>Estudiamos tu cocina en tu propia casa y te proponemos la distribución que encaja: en L o en U para los pisos pequeños del casco, con isla o península para los chalets de El Pinar y La Dehesa. Ves la propuesta con planos y materiales antes de que empiece la obra.</p></div></div>
-      <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Mobiliario y encimeras</h3><p>Muebles a medida hasta el techo para ganar almacenaje en cocinas pequeñas, y encimeras resistentes de cuarzo, Silestone, Dekton, granito o porcelánico de gran formato, elegidas para el uso que le das a tu cocina cada día.</p></div></div>
-      <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Instalaciones nuevas</h3><p>Revisamos y renovamos fontanería, electricidad, gas y evacuación cuando tu cocina lo necesita, algo habitual en las casas de pueblo de más de 50 años. Movemos las tomas al abrir la cocina al salón, con materiales homologados y certificaciones.</p></div></div>
-      <div class="nv-check-item"><div class="nv-check">✓</div><div><h3>Iluminación y acabados</h3><p>Alicatados, suelos fáciles de limpiar, LED bajo mueble para las cocinas oscuras del casco, focos y pintura. Cuidamos cada junta, cada rodapié y cada detalle para que el acabado se vea fino y terminado.</p></div></div>
+      <div class="nv-check-item"><div class="nv-check"><i class="fa-solid fa-pen-ruler"></i><span class="v4-sr">✓</span></div><div><h3>Diseño personalizado</h3><p>Estudiamos tu cocina en tu propia casa y te proponemos la distribución que encaja: en L o en U para los pisos pequeños del casco, con isla o península para los chalets de El Pinar y La Dehesa. Ves la propuesta con planos y materiales antes de que empiece la obra.</p></div></div>
+      <div class="nv-check-item"><div class="nv-check"><i class="fa-solid fa-kitchen-set"></i><span class="v4-sr">✓</span></div><div><h3>Mobiliario y encimeras</h3><p>Muebles a medida hasta el techo para ganar almacenaje en cocinas pequeñas, y encimeras resistentes de cuarzo, Silestone, Dekton, granito o porcelánico de gran formato, elegidas para el uso que le das a tu cocina cada día.</p></div></div>
+      <div class="nv-check-item"><div class="nv-check"><i class="fa-solid fa-faucet-drip"></i><span class="v4-sr">✓</span></div><div><h3>Instalaciones nuevas</h3><p>Revisamos y renovamos fontanería, electricidad, gas y evacuación cuando tu cocina lo necesita, algo habitual en las casas de pueblo de más de 50 años. Movemos las tomas al abrir la cocina al salón, con materiales homologados y certificaciones.</p></div></div>
+      <div class="nv-check-item"><div class="nv-check"><i class="fa-solid fa-lightbulb"></i><span class="v4-sr">✓</span></div><div><h3>Iluminación y acabados</h3><p>Alicatados, suelos fáciles de limpiar, LED bajo mueble para las cocinas oscuras del casco, focos y pintura. Cuidamos cada junta, cada rodapié y cada detalle para que el acabado se vea fino y terminado.</p></div></div>
     </div>
   </div></section>
 <div class="blog-post-container"><article class="blog-post-body">
     <h2>Proyectos reales en Navalcarnero</h2>
-    <div class="blog-single-image" style="margin:20px 0;text-align:center;"><img src="img/landing/cocina-antes.jpg" alt="Antes de la reforma de una cocina cerrada en Navalcarnero" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">El antes de una cocina cerrada y oscura: abrir el espacio, renovar las instalaciones y ganar luz y encimera, como en muchos pisos del casco histórico de Navalcarnero.</p>
-    <div class="blog-single-image" style="margin:30px 0;text-align:center;"><img src="img/landing/cocina-blanca.jpg" alt="Cocina blanca reformada con muebles a medida en Navalcarnero" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"></div>
-    <p style="text-align:center;color:var(--gold);font-size:0.95rem;">Cocina blanca y luminosa con almacenaje a medida hasta el techo, una solución que encaja tanto en los pisos del centro como en los adosados de La Estación y el Barrio del Cid.</p>
+    <div class="blog-single-image v4-fig" style="margin:20px 0;text-align:center;"><img src="img/landing/cocina-antes.jpg" alt="Antes de la reforma de una cocina cerrada en Navalcarnero" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-kitchen-set"></i>Cocina · Navalcarnero</span></div>
+    <p class="v4-caption">El antes de una cocina cerrada y oscura: abrir el espacio, renovar las instalaciones y ganar luz y encimera, como en muchos pisos del casco histórico de Navalcarnero.</p>
+    <div class="blog-single-image v4-fig" style="margin:30px 0;text-align:center;"><img src="img/landing/cocina-real-isla.jpg" alt="Cocina blanca reformada con isla y muebles a medida en Navalcarnero" style="width:100%;max-height:480px;object-fit:cover;border-radius:8px;"><span class="v4-photo-tag"><i class="fa-solid fa-kitchen-set"></i>Cocina · Navalcarnero</span></div>
+    <p class="v4-caption">Cocina blanca y luminosa con almacenaje a medida hasta el techo, una solución que encaja tanto en los pisos del centro como en los adosados de La Estación y el Barrio del Cid.</p>
   </article></div>
-  <section class="section-dark"><div class="container">
+  <div class="v4-cta-line">
+    <p>¿Quieres un resultado así en tu cocina?</p>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-arrow-right"></i>Pide tu presupuesto</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+  </div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Nuestro Método</span><h2 class="section-title">Cómo reformamos tu cocina</h2>
     <p class="section-desc">Un proceso claro en 4 pasos para que vivas tu reforma con total tranquilidad desde la primera visita hasta la entrega.</p>
     <div class="nv-metodo-steps">
-      <div class="nv-metodo-step"><div class="nv-metodo-num">01</div><h3>Visita y medición</h3><p>Quedamos en tu vivienda, sea un piso del casco histórico o un chalet de El Pinar o La Dehesa. Tomamos medidas exactas, revisamos tabiques, fontanería y electricidad, y escuchamos tus gustos y tu presupuesto.</p></div>
-      <div class="nv-metodo-step"><div class="nv-metodo-num">02</div><h3>Diseño y presupuesto cerrado</h3><p>Te entregamos una propuesta a medida con planos y materiales, pensada para tu tipo de vivienda, y un presupuesto CERRADO sin sorpresas antes de empezar la obra.</p></div>
-      <div class="nv-metodo-step"><div class="nv-metodo-num">03</div><h3>Ejecución coordinada</h3><p>Un solo equipo coordina albañilería, fontanería, electricidad y carpintería según el calendario acordado, y tú tienes un único interlocutor durante toda la obra.</p></div>
-      <div class="nv-metodo-step"><div class="nv-metodo-num">04</div><h3>Entrega llave en mano</h3><p>Te entregamos la cocina limpia y lista para usar, con todos los acabados rematados y revisados contigo, para que estrenes tu cocina desde el primer día.</p></div>
+      <div class="nv-metodo-step"><div class="nv-metodo-top"><div class="nv-metodo-num">01</div><i class="fa-solid fa-magnifying-glass nv-metodo-ico"></i></div><h3>Visita y medición</h3><p>Quedamos en tu vivienda, sea un piso del casco histórico o un chalet de El Pinar o La Dehesa. Tomamos medidas exactas, revisamos tabiques, fontanería y electricidad, y escuchamos tus gustos y tu presupuesto.</p></div>
+      <div class="nv-metodo-step"><div class="nv-metodo-top"><div class="nv-metodo-num">02</div><i class="fa-solid fa-pen-ruler nv-metodo-ico"></i></div><h3>Diseño y presupuesto cerrado</h3><p>Te entregamos una propuesta a medida con planos y materiales, pensada para tu tipo de vivienda, y un presupuesto CERRADO sin sorpresas antes de empezar la obra.</p></div>
+      <div class="nv-metodo-step"><div class="nv-metodo-top"><div class="nv-metodo-num">03</div><i class="fa-solid fa-helmet-safety nv-metodo-ico"></i></div><h3>Ejecución coordinada</h3><p>Un solo equipo coordina albañilería, fontanería, electricidad y carpintería según el calendario acordado, y tú tienes un único interlocutor durante toda la obra.</p></div>
+      <div class="nv-metodo-step"><div class="nv-metodo-top"><div class="nv-metodo-num">04</div><i class="fa-solid fa-key nv-metodo-ico"></i></div><h3>Entrega llave en mano</h3><p>Te entregamos la cocina limpia y lista para usar, con todos los acabados rematados y revisados contigo, para que estrenes tu cocina desde el primer día.</p></div>
     </div>
   </div></section>
-  <section class="section-dark"><div class="container">
+  <div class="v4-cta-dark">
+    <h3>Sin sorpresas en el precio final ni retrasos en la entrega</h3>
+    <div class="v4-cta-row">
+      <a href="#contacto" class="v4-btn"><i class="fa-solid fa-calendar-check"></i>Pide tu visita gratuita</a>
+      <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>609 102 087</a>
+    </div>
+    <p class="v4-cta-note"><i class="fa-solid fa-clock"></i>Respuesta en menos de 24 horas</p>
+  </div>
+  <section class="section-dark v4-dark2"><div class="container">
     <span class="section-tag">Dudas frecuentes</span><h2 class="section-title">Preguntas sobre reformas de cocina</h2>
-    <div style="max-width:900px;margin:30px auto 0;">
+    <div class="v4-faq" style="max-width:900px;margin:30px auto 0;">
 <details style="margin-bottom:16px;background:var(--dark-card,#1a1a1a);border:var(--border-light,1px solid rgba(255,255,255,0.08));border-radius:8px;padding:16px 20px;color:#fff;">
           <summary style="cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;color:var(--gold,#d4af37);">¿Cuánto cuesta reformar una cocina?</summary>
           <p style="margin-top:12px;color:rgba(255,255,255,0.85);line-height:1.7;">El presupuesto depende del tamaño de la cocina, los materiales elegidos y si hay que mover instalaciones. Tras la visita gratuita te entregamos un presupuesto detallado y CERRADO antes de empezar, sin sorpresas.</p>
@@ -157,6 +234,10 @@
         </details>
 </div>
   </div></section>
+  <div class="v4-cta-preform">
+    <p>¿Tienes alguna otra duda sobre tu reforma?</p>
+    <a href="tel:+34609102087" class="v4-phone"><i class="fa-solid fa-phone"></i>Llámanos al 609 102 087</a>
+  </div>
 <!-- SECTION: CONTACTO (idéntico al index.html para que JS lo trate igual) -->
   <section class="contact-section" id="contacto">
     <div class="contact-grid">
