@@ -3,3 +3,23 @@
 .blog-related-landing a{color:#8a6d1f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.blog-related-landing{margin-left:16px;margin-right:16px;padding:18px 16px}}
 
+/* Preview: enlaces de ciudades integrados en Cobertura (Servicios) */
+.coverage-cities{line-height:1.35;margin-top:26px;padding-top:18px;border-top:2px solid var(--gold,#d4af37)}
+.contact-info .coverage-cities-title{margin:0 0 6px;font-family:var(--font-subtitle);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a6d1f}
+.coverage-city{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.coverage-city:last-child{border-bottom:0}
+.coverage-city-name{font-weight:700;color:#1a1a1a;white-space:nowrap}
+.coverage-city-links{display:flex;align-items:baseline;gap:7px;white-space:nowrap;font-size:.92rem}
+.coverage-city-links i{font-style:normal;color:rgba(0,0,0,.35)}
+.coverage-city-links a{color:#8a6d1f;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(212,175,55,.55);padding-bottom:1px}
+.coverage-city-links a:hover,.coverage-city-links a:focus{color:#6d5514;border-bottom-color:#8a6d1f}
+@media(max-width:600px){
+ .coverage-cities{margin-top:22px}
+ .coverage-city{gap:8px;padding:7px 0}
+ .coverage-city-name{font-size:.88rem;min-width:0}
+ .coverage-city-links{gap:5px;font-size:.8rem}
+}
+@media(max-width:380px){
+ .coverage-city-name{white-space:normal}
+ .coverage-city-links{font-size:.84rem}
+}
