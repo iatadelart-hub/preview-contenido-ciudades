@@ -195,3 +195,4 @@ body.menu-open::before {
   /* Ninguna imagen se sale de su contenedor */
   img { max-width: 100%; }
 }
+
