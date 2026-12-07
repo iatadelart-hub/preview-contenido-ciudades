@@ -1547,7 +1547,7 @@ footer {
 .footer-col details.footer-more .footer-city a { color: #888; font-size: 13px; }
 .footer-col details.footer-more .footer-city a:hover { color: var(--gold); }
 
-/* Nueva sección de blog antes de contacto */
+/* Nueva sección de blog entre lead magnet y contacto */
 .blog-cta-section {
   background-color: var(--bg-light);
   color: var(--text-dark);
@@ -1589,12 +1589,6 @@ footer {
   flex: 0 0 auto;
   white-space: nowrap;
 }
-.coverage-cities-final {
-  padding-bottom: 40px;
-}
-.coverage-cities-final + .blog-cta-section {
-  padding-top: 0;
-}
 @media (max-width: 768px) {
   .blog-cta-section {
     padding: 40px 20px;
@@ -1611,8 +1605,5 @@ footer {
   .blog-cta-btn {
     width: 100%;
     max-width: 320px;
-  }
-  .coverage-cities-final + .blog-cta-section {
-    padding-top: 0;
   }
 }

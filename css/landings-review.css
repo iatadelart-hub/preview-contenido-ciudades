@@ -20,3 +20,4 @@ body.landing-review .hero-simple-content p{max-width:100%;overflow-wrap:break-wo
 body.landing-review .card{text-align:center}
 body.landing-review .reviews-link{display:inline-block;margin-top:26px;color:#8a6d1f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:768px){body.landing-review .hero-simple-content h1{font-size:clamp(32px,9.3vw,40px)}body.landing-review .reviews-grid{grid-template-columns:1fr}body.landing-review .blog-post-container{padding-top:38px;padding-bottom:38px}}
+
