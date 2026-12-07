@@ -15,7 +15,8 @@
 .coverage-details-icon::before{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-right:2px solid #8a6d1f;border-bottom:2px solid #8a6d1f;transform:translate(-50%,-65%) rotate(45deg);transition:transform .25s ease}
 .coverage-details[open] .coverage-details-icon::before{transform:translate(-50%,-35%) rotate(225deg)}
 .coverage-cities{line-height:1.35}
-.coverage-cities-final .coverage-cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:30px;padding:2px 4px 20px}
+.coverage-cities-final .coverage-cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:30px;padding:2px 4px 8px}
+.coverage-details-note{margin:0;padding:12px 4px 20px;text-align:center;font-family:var(--font-subtitle);font-size:.98rem;font-weight:700;letter-spacing:.02em;color:#8a6d1f}
 .coverage-city{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.08);min-width:0}
 .coverage-city:last-child{border-bottom:0}
 .coverage-city-name{font-weight:700;color:#1a1a1a;white-space:nowrap;font-size:.94rem}
