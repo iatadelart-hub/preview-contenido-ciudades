@@ -24,8 +24,8 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Blog de Reformas e Interiorismo | Tadelart Madrid">
   <meta property="og:description" content="Tendencias de cocinas abiertas, baños de lujo, eficiencia energética y más.">
-  <meta property="og:image" content="https://iatadelart-hub.github.io/preview-contenido-ciudades/tadelart%20logo%20degradado.png">
-  <meta property="og:url" content="https://iatadelart-hub.github.io/preview-contenido-ciudades/blog.html">
+  <meta property="og:image" content="tadelart logo degradado.png">
+  <meta property="og:url" content="https://tadelart.com/blog">
   <meta property="og:site_name" content="Tadelart Obras y Reformas">
 
   <!-- FAVICON -->
@@ -51,7 +51,6 @@
   }
   </script>
   <link rel="stylesheet" href="css/mobile-fix.css">
-  <link rel="stylesheet" href="css/enlaces-servicios-blog.css">
 </head>
 <body>
 
@@ -62,7 +61,7 @@
 
   <!-- HEADER -->
   <header>
-    <a href="https://tadelart.com/" class="logo-container">
+    <a href="index.html" class="logo-container">
       <img src="logo tadelart blanco.png" alt="Tadelart Obras y Reformas Logo">
     </a>
     <div class="menu-toggle">
@@ -71,10 +70,10 @@
       <span></span>
     </div>
     <ul class="nav-menu">
-      <li><a href="https://tadelart.com/" class="nav-link">Inicio</a></li>
-      <li><a href="https://tadelart.com/nosotros" class="nav-link">Nosotros</a></li>
+      <li><a href="index.html" class="nav-link">Inicio</a></li>
+      <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
       <li><a href="servicios.html" class="nav-link">Servicios</a></li>
-      <li><a href="https://tadelart.com/proyectos" class="nav-link">Proyectos</a></li>
+      <li><a href="proyectos.html" class="nav-link">Proyectos</a></li>
       <li><a href="blog.html" class="nav-link active">Blog</a></li>
       <li><a href="https://tadelart.com/contacto" class="nav-btn">Contacto</a></li>
     
@@ -219,6 +218,65 @@
     </div>
   </section>
 
+  <!-- SECTION: CONTACTO -->
+  <section class="contact-section" id="contacto">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Contacto</span>
+        <h2>Hablemos de tu proyecto</h2>
+        <p>Rellena el formulario y nuestro equipo técnico se pondrá en contacto contigo para valorar tu idea sin compromiso en menos de 24 horas.</p>
+        <div class="info-item">
+          <div class="info-icon"><a href="tel:+34609102087"><i class="fa-solid fa-phone"></i></a></div>
+          <div class="info-text">
+            <h4>Teléfono</h4>
+            <p><a href="tel:+34609102087" style="color: inherit; text-decoration: none;">+34 609 102 087</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="info-text">
+            <h4>Email</h4>
+            <p><a href="mailto:comercial@tadelart.com" style="color: inherit; text-decoration: none;">comercial@tadelart.com</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="info-text">
+            <h4>Ubicación Central</h4>
+            <p>Madrid provincia</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-container">
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Nombre Completo</label>
+            <input type="text" id="name" required placeholder="Ej. Juan Pérez">
+          </div>
+          <div class="form-group">
+            <label for="contact-info">E-mail o Teléfono de Contacto</label>
+            <input type="text" id="contact-info" required placeholder="Ej. juan@email.com o 600000000">
+          </div>
+          <div class="form-group">
+            <label for="project-type">Tipo de Proyecto</label>
+            <select id="project-type" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="reforma-integral">Reforma Integral</option>
+              <option value="interiorismo">Diseño de Interiores</option>
+              <option value="cocina-baño">Cocina o Baño</option>
+              <option value="local-oficina">Local u Oficina</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje o Detalles Adicionales</label>
+            <textarea id="message" rows="4" placeholder="Explícanos tu idea..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Enviar Solicitud</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer>
     <div class="footer-grid">
@@ -235,10 +293,10 @@
       <div class="footer-col">
         <h4>Navegación</h4>
         <ul class="footer-links">
-          <li><a href="https://tadelart.com/">Inicio</a></li>
-          <li><a href="https://tadelart.com/nosotros">El Equipo Tadelart</a></li>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">El Equipo Tadelart</a></li>
           <li><a href="servicios.html">Nuestros Servicios</a></li>
-          <li><a href="https://tadelart.com/proyectos">Portfolio de Proyectos</a></li>
+          <li><a href="proyectos.html">Portfolio de Proyectos</a></li>
           <li><a href="blog.html">Blog y Tendencias</a></li>
         </ul>
       </div>
@@ -289,6 +347,15 @@
 
   <!-- SCRIPTS -->
   <script src="js/script.js"></script>
-<script>if(location.hostname.endsWith('github.io')||location.hostname==='localhost'||location.hostname==='127.0.0.1'){document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Formulario de prueba: no se ha enviado ningún dato.');},true);}</script></body></html>
+<!-- Preview only: bloquear envíos para no generar leads reales -->
+  <script>
+    document.addEventListener('submit', function (event) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }, true);
+  </script>
+</body>
+</html>
+
 
 
