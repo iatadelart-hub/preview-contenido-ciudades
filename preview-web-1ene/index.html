@@ -1898,15 +1898,25 @@ body.menu-open::before {
     <!-- Google tag (gtag.js) -->
     
     
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Anton&display=swap" rel="stylesheet"><style>
-/* PREVIEW 1-ene: DM Serif Display (fuente plantillas Canva) solo titulos de seccion; hero intacto (Rokkitt).
-   Fallback offline para render local: Noto Serif Display. Con internet carga DM Serif Display real. */
-section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .contact-section h2{
-  font-family:'DM Serif Display','Noto Serif Display',Georgia,serif !important;font-weight:400 !important;letter-spacing:.01em;line-height:1.05 !important}
-.card h3, section h3{font-family:'DM Serif Display','Noto Serif Display',Georgia,serif !important;font-weight:400 !important;line-height:1.08 !important}
+<style>
+/* PREVIEW v2 1-ene: sistema tipografico REAL de la plantilla Canva de contenido.
+   Portada plantilla: DM Serif Display cursiva + Anton mayusculas enorme + DM Serif #d4af37.
+   Aplicado a la web: eyebrow DM Serif italic, titulo Anton uppercase junto, palabra clave dorada.
+   Hero intacto. Fuentes locales exactas para que se vea igual sin depender de Google Fonts. */
+@font-face{font-family:'Anton';src:url('fonts/Anton-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Serif Display';src:url('fonts/DMSerifDisplay-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Serif Display';src:url('fonts/DMSerifDisplay-Italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+section .section-tag{font-family:'DM Serif Display',Georgia,serif !important;font-style:italic !important;font-weight:400 !important;text-transform:none !important;letter-spacing:.02em !important;font-size:clamp(20px,5.6vw,27px) !important;color:#b8912f !important;line-height:1.1 !important}
+.section-dark .section-tag{color:#d4af37 !important}
+section h2,.section-title,.blog-cta-section h2,.lead-magnet-section h2,.contact-section h2{
+ font-family:'Anton',Impact,sans-serif !important;font-weight:400 !important;text-transform:uppercase !important;
+ letter-spacing:.01em !important;line-height:.98 !important;font-size:clamp(38px,10.5vw,64px) !important}
+.gold{color:#d4af37}
+.card h3,section h3{font-family:'Anton',Impact,sans-serif !important;font-weight:400 !important;text-transform:uppercase !important;letter-spacing:.02em !important;line-height:1.0 !important;font-size:clamp(21px,5.8vw,27px) !important}
+section p,.card p{font-family:Ubuntu,Helvetica,Arial,sans-serif !important;line-height:1.65 !important}
+.metodo-num{font-family:'DM Serif Display',Georgia,serif !important;font-style:italic !important;color:#d4af37 !important}
 .preview-pill{position:fixed;left:12px;bottom:12px;z-index:9999;background:#0a0a0a;color:#d4af37;font-family:Ubuntu,Helvetica,sans-serif;font-size:11px;letter-spacing:1.5px;padding:7px 12px;border:1px solid rgba(212,175,55,.5);border-radius:999px}
 .preview-note{font-size:13px;color:#888;text-align:center;margin-top:18px}
-.detalle-gold{color:#aa7c11;font-style:italic}
 </style></head>
 <body>
 
@@ -2012,7 +2022,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
         <img src="https://tadelart.com/logo tadelart negro fondo transparente.png" alt="Tadelart Obras y Reformas" class="section-logo">
       </div>
       <span class="section-tag">Nuestras Especialidades</span>
-      <h2 class="section-title">Rediseñamos cualquier espacio</h2>
+      <h2 class="section-title">Rediseñamos cualquier <span class="gold">espacio</span></h2>
       <p class="section-desc">En Tadelart Obras y Reformas ejecutamos proyectos de alta gama adaptados a las exigencias operativas y estéticas del presente.</p>
       
       <div class="grid-container">
@@ -2030,7 +2040,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
         <!-- Card 2: Locales -->
         <div class="card">
           <div class="card-img">
-            <img src="img/locales-detalle.jpg" alt="Reformas de Locales Comerciales en Madrid" loading="lazy" decoding="async">
+            <img src="img/locales.jpg" alt="Local comercial reformado: mano abriendo puerta de cristal, mostrador de piedra" loading="lazy" decoding="async">
           </div>
           <div class="card-content">
             <div class="card-icon"><i class="fa-solid fa-shop"></i></div>
@@ -2041,7 +2051,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
         <!-- Card 3: Oficinas -->
         <div class="card">
           <div class="card-img">
-            <img src="img/oficinas-detalle.jpg" alt="Reformas de Oficinas Premium" loading="lazy" decoding="async">
+            <img src="img/oficinas.jpg" alt="Oficina reformada: mano sobre mesa de trabajo de roble" loading="lazy" decoding="async">
           </div>
           <div class="card-content">
             <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
@@ -2057,7 +2067,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
   <section class="section-light" style="padding-top:0">
     <div class="container">
       <span class="section-tag">Cocinas · Baños · Dormitorios</span>
-      <h2 class="section-title">El detalle que <span class="detalle-gold">se toca</span></h2>
+      <h2 class="section-title">El detalle que <span class="gold">se toca</span></h2>
       <p class="section-desc">Acabados a medida que se notan al abrir un mueble, tocar una encimera o estrenar tu baño.</p>
       <div class="grid-container">
         <div class="card">
@@ -2081,7 +2091,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
   <section class="section-dark">
     <div class="container">
       <span class="section-tag">Nuestros Pilares</span>
-      <h2 class="section-title">Paz Mental y Garantía</h2>
+      <h2 class="section-title">Paz mental y <span class="gold">garantía</span></h2>
       <p class="section-desc">Garantizamos una ejecución impecable libre de sorpresas presupuestarias y plazos interminables.</p>
       
       <div class="grid-container">
@@ -2117,7 +2127,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
   <section class="section-light">
     <div class="container">
       <span class="section-tag">Cómo Trabajamos</span>
-      <h2 class="section-title">Nuestra Metodología</h2>
+      <h2 class="section-title">Nuestra <span class="gold">metodología</span></h2>
       <p class="section-desc">Cuatro fases diseñadas para acompañarte desde el primer boceto hasta la entrega de llaves.</p>
       
       <div class="metodologia-linear">
@@ -2130,7 +2140,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
             <p>Escuchamos detenidamente tus necesidades de espacio y estilo, creando los primeros planos y renders para definir el rumbo estético del proyecto.</p>
           </div>
           <div class="metodo-img">
-            <img src="img/metodo-idea.jpg" alt="Idea y Concepto de Reformas" loading="lazy" decoding="async">
+            <img src="img/metodo-idea-v2.jpg" alt="Plano de vivienda sobre la mesa, idea y concepto del proyecto" loading="lazy" decoding="async">
           </div>
         </div>
         
@@ -2142,7 +2152,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
             <p>Seleccionamos acabados premium, planificamos las fases técnicas de la obra y elaboramos un presupuesto cerrado y detallado sin sorpresas ocultas.</p>
           </div>
           <div class="metodo-img">
-            <img src="img/metodo-calidades.jpg" alt="Planificación y Presupuesto Cerrado" loading="lazy" decoding="async">
+            <img src="img/metodo-planificacion.jpg" alt="Manos comparando muestras de materiales junto al plano, planificación de calidades" loading="lazy" decoding="async">
           </div>
         </div>
         
@@ -2154,7 +2164,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
             <p>Nuestros expertos técnicos coordinan los diferentes oficios bajo una supervisión estricta, garantizando planimetrías y acabados perfectos.</p>
           </div>
           <div class="metodo-img">
-            <img src="img/metodo-ejecucion.jpg" alt="Ejecución de Obra Premium" loading="lazy" decoding="async">
+            <img src="img/metodo-ejecucion-v2.jpg" alt="Manos del instalador ajustando con nivel un mueble a medida, ejecución" loading="lazy" decoding="async">
           </div>
         </div>
         
@@ -2166,7 +2176,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
             <p>Llevamos a cabo una limpieza profunda de fin de obra y una exhaustiva revisión de calidades para entregarte tu nuevo espacio listo para disfrutar.</p>
           </div>
           <div class="metodo-img">
-            <img src="img/metodo-entrega.jpg" alt="Limpieza Final y Entrega" loading="lazy" decoding="async">
+            <img src="img/metodo-entrega.jpg" alt="Suelo nuevo limpio tras la reforma, limpieza final y revisión de calidades" loading="lazy" decoding="async">
           </div>
         </div>
         
@@ -2183,7 +2193,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
     <div class="contact-grid">
       <div class="contact-info">
         <span class="section-tag">Sobre Tadelart</span>
-        <h2>Técnica Tradicional, Visión Vanguardista</h2>
+        <h2>Técnica tradicional, visión <span class="gold">vanguardista</span></h2>
         <p>En <strong>Tadelart Obras y Reformas</strong> combinamos con precisión quirúrgica las técnicas de construcción de la vieja escuela con las visiones de interiorismo más avanzadas e innovadoras de la actualidad.
         <br><br>
         Cada miembro de nuestra plantilla es un especialista apasionado de su oficio, aportando un cuidado obsesivo por el detalle y el refinamiento que tu hogar merece.</p>
@@ -2193,7 +2203,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
       </div>
       <div style="display: flex; align-items: center; justify-content: center;">
         <div style="border-radius: 8px; overflow: hidden; border: 1px solid rgba(212,175,55,0.3); width: 100%; aspect-ratio: 4/3;">
-          <img src="img/nosotros-detalle.jpg" alt="Interiorismo y Reformas Tadelart" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
+          <img src="img/nosotros-salon.jpg" alt="Salón de vivienda reformada con carpintería de madera, sobre Tadelart" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;">
         </div>
       </div>
     </div>
@@ -2207,7 +2217,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
     <div class="blog-cta-inner">
       <div class="blog-cta-text">
         <span class="section-tag">Blog y tendencias</span>
-        <h2 id="blog-cta-title">Ideas para tu próxima reforma</h2>
+        <h2 id="blog-cta-title">Ideas para tu próxima <span class="gold">reforma</span></h2>
         <p>Consejos, tendencias y guías prácticas para planificar tu cocina, tu baño o tu reforma integral con criterio.</p>
       </div>
       <a href="https://tadelart.com/blog" class="btn btn-gold blog-cta-btn">Visita Nuestro Blog</a>
@@ -2217,7 +2227,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
   <section class="lead-magnet-section">
     <div class="lead-container">
       <div class="lead-text">
-        <h2>¿Pensando en reformar tu hogar?</h2>
+        <h2>¿Pensando en reformar tu <span class="gold">hogar?</span></h2>
         <p>Descarga nuestra <span class="guia-gratuita-destacada">guía gratuita</span>, la Guía de Precios de Reformas 2027 en Madrid, y planifica tu inversión sin sorpresas.</p>
       </div>
       <form class="lead-form">
@@ -2238,7 +2248,7 @@ section h2, .section-title, .blog-cta-section h2, .lead-magnet-section h2, .cont
     <div class="contact-grid">
       <div class="contact-info">
         <span class="section-tag">Contacto</span>
-        <h2>Hablemos de tu proyecto</h2>
+        <h2>Hablemos de tu <span class="gold">proyecto</span></h2>
         <p>Rellena el formulario y nuestro equipo técnico se pondrá en contacto contigo para valorar tu idea sin compromiso en menos de 24 horas.</p>
         <div class="info-item">
           <div class="info-icon"><a href="tel:+34609102087"><i class="fa-solid fa-phone"></i></a></div>
